@@ -1,0 +1,132 @@
+[
+ {
+  "name": "Gambrinus Original 10 6pack",
+  "price": 89.9,
+  "old_price": 134.9,
+  "volume": "6× 0,5 l",
+  "price_per_l": 29.97,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Krušovice 11",
+  "price": 14.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 29.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Velkopopovický Kozel 10",
+  "price": 12.9,
+  "old_price": 17.9,
+  "volume": "0,5 l",
+  "price_per_l": 25.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Zlatopramen Soulad",
+  "price": 14.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 29.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Birell",
+  "price": 18.9,
+  "old_price": 24.9,
+  "volume": "0,5 l",
+  "price_per_l": 37.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Birell 4pack",
+  "price": 54.9,
+  "old_price": 69.9,
+  "volume": "4× 0,33 l",
+  "price_per_l": 41.6,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Staropramen 12",
+  "price": 14.9,
+  "old_price": 25.9,
+  "volume": "0,5 l",
+  "price_per_l": 29.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": "2026-12-15"
+ },
+ {
+  "name": "Budweiser Budvar Original",
+  "price": 19.9,
+  "old_price": 32.9,
+  "volume": "0,5 l",
+  "price_per_l": 39.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Braník 11",
+  "price": 42.9,
+  "old_price": 69.9,
+  "volume": "2 l",
+  "price_per_l": 21.45,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Braník",
+  "price": 9.9,
+  "old_price": 14.9,
+  "volume": "0,5 l",
+  "price_per_l": 19.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Zlatopramen 11",
+  "price": 34.9,
+  "old_price": 54.9,
+  "volume": "1,5 l",
+  "price_per_l": 23.27,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Pilsner Urquell 7pack + gobletka",
+  "price": 259,
+  "old_price": null,
+  "volume": "7× 0,5 l",
+  "price_per_l": 74,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Velkopopovický Kozel 10",
+  "price": 12.9,
+  "old_price": 17.9,
+  "volume": "0,5 l",
+  "price_per_l": 25.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ }
+]

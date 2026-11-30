@@ -1,0 +1,232 @@
+[
+ {
+  "name": "Pilsner Urquell",
+  "price": 25.9,
+  "old_price": null,
+  "volume": "0,5 l",
+  "price_per_l": 51.8,
+  "note": null,
+  "valid_from": "2026-12-02",
+  "valid_to": "2026-12-08"
+ },
+ {
+  "name": "Radegast Rázná 10",
+  "price": 13.9,
+  "old_price": 17.9,
+  "volume": "0,5 l",
+  "price_per_l": 27.8,
+  "note": "s Clubcard",
+  "valid_from": "2026-12-02",
+  "valid_to": "2026-12-24"
+ },
+ {
+  "name": "Pilsner Urquell Dárkové balení",
+  "price": 386.9,
+  "old_price": 479.0,
+  "volume": "7× 0,5 l",
+  "price_per_l": 110.54,
+  "note": "s Clubcard",
+  "valid_from": "2026-10-27",
+  "valid_to": "2027-01-10"
+ },
+ {
+  "name": "Pilsner Urquell Metr",
+  "price": 245.9,
+  "old_price": 309.9,
+  "volume": "6× 0,5 l",
+  "price_per_l": 81.97,
+  "note": "s Clubcard",
+  "valid_from": "2026-10-27",
+  "valid_to": "2027-01-10"
+ },
+ {
+  "name": "Guinness Draught Stout Dárkové balení",
+  "price": 229.9,
+  "old_price": 299.9,
+  "volume": "3× 440 ml",
+  "price_per_l": 174.2,
+  "note": "s Clubcard",
+  "valid_from": "2026-10-27",
+  "valid_to": "2027-01-10"
+ },
+ {
+  "name": "Stella Artois",
+  "price": 24.9,
+  "old_price": 31.9,
+  "volume": "0,5 l",
+  "price_per_l": 49.8,
+  "note": "s Clubcard",
+  "valid_from": "2026-12-02",
+  "valid_to": "2026-12-24"
+ },
+ {
+  "name": "Krušovice Bohém dárkové balení",
+  "price": 249.9,
+  "old_price": 289.9,
+  "volume": "8× 0,5 l",
+  "price_per_l": 62.48,
+  "note": "s Clubcard",
+  "valid_from": "2026-10-27",
+  "valid_to": "2027-01-10"
+ },
+ {
+  "name": "Corona Extra",
+  "price": 29.9,
+  "old_price": 39.9,
+  "volume": "0,33 l",
+  "price_per_l": 90.61,
+  "note": "s Clubcard",
+  "valid_from": "2026-10-27",
+  "valid_to": "2027-01-10"
+ },
+ {
+  "name": "Rastinger Ležák 7%",
+  "price": 14.9,
+  "old_price": 17.9,
+  "volume": "0,5 l",
+  "price_per_l": 29.8,
+  "note": "s Clubcard",
+  "valid_from": "2026-12-02",
+  "valid_to": "2026-12-24"
+ },
+ {
+  "name": "Krušovice Hořké Nealko",
+  "price": 11.9,
+  "old_price": 16.9,
+  "volume": "0,5 l",
+  "price_per_l": 23.8,
+  "note": "s Clubcard",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Krušovice Originál 10",
+  "price": 11.9,
+  "old_price": 16.9,
+  "volume": "0,5 l",
+  "price_per_l": 23.8,
+  "note": "s Clubcard",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Staropramen 10",
+  "price": 11.9,
+  "old_price": 17.9,
+  "volume": "0,5 l",
+  "price_per_l": 23.8,
+  "note": "s Clubcard",
+  "valid_from": "2026-11-25",
+  "valid_to": "2026-12-08"
+ },
+ {
+  "name": "Krušovice Královský Ležák 12",
+  "price": 17.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 35.8,
+  "note": "s Clubcard",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Mustang 11",
+  "price": 18.9,
+  "old_price": 25.9,
+  "volume": "0,5 l",
+  "price_per_l": 37.8,
+  "note": "s Clubcard",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Budvar",
+  "price": 19.9,
+  "old_price": 31.9,
+  "volume": "0,5 l",
+  "price_per_l": 39.8,
+  "note": "s Clubcard, max. 10 ks/den",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Gambrinus Originál 10",
+  "price": 16.9,
+  "old_price": 22.9,
+  "volume": "0,5 l",
+  "price_per_l": 33.8,
+  "note": "s Clubcard",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Zubr Grand",
+  "price": 14.9,
+  "old_price": 19.9,
+  "volume": "0,5 l",
+  "price_per_l": 29.8,
+  "note": "s Clubcard",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Zubr",
+  "price": 16.9,
+  "old_price": 21.9,
+  "volume": "0,5 l",
+  "price_per_l": 33.8,
+  "note": "s Clubcard",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Zubr Grand",
+  "price": 18.9,
+  "old_price": 22.9,
+  "volume": "0,5 l",
+  "price_per_l": 37.8,
+  "note": "s Clubcard",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Holba Šerák",
+  "price": 14.9,
+  "old_price": 19.9,
+  "volume": "0,5 l",
+  "price_per_l": 29.8,
+  "note": "s Clubcard",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Litovel",
+  "price": 15.9,
+  "old_price": 22.9,
+  "volume": "0,5 l",
+  "price_per_l": 31.8,
+  "note": "s Clubcard",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Litovel Černý citron Nealko",
+  "price": 18.9,
+  "old_price": 22.9,
+  "volume": "0,5 l",
+  "price_per_l": 37.8,
+  "note": "s Clubcard",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Holba Šerák",
+  "price": 18.9,
+  "old_price": 22.9,
+  "volume": "0,5 l",
+  "price_per_l": 37.8,
+  "note": "s Clubcard",
+  "valid_from": null,
+  "valid_to": null
+ }
+]
