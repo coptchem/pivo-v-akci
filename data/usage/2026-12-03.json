@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-03",
+ "rows": [
+  {
+   "chain": "Lidl",
+   "model": "claude-haiku-5-5",
+   "calls": 4,
+   "pages": 4,
+   "input_tokens": 19200,
+   "output_tokens": 2046
+  }
+ ]
+}

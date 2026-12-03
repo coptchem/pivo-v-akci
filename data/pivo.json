@@ -1,39 +1,38 @@
 {
- "updated": "2026-12-01",
- "count": 278,
+ "updated": "2026-12-03",
+ "count": 230,
  "sources": {
   "Kaufland": {
    "source": "přímo",
-   "count": 58
+   "count": 31
   },
   "Lidl": {
-   "source": "záloha",
-   "count": 11,
-   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x76985fc32f70>"
+   "source": "přímo",
+   "count": 7
   },
   "Billa": {
    "source": "přímo",
-   "count": 105
+   "count": 96
   },
   "Tesco": {
    "source": "přímo",
-   "count": 39
+   "count": 32
   },
   "Globus": {
    "source": "přímo",
-   "count": 28
+   "count": 32
   },
   "Albert": {
    "source": "přímo",
-   "count": 88
+   "count": 63
   },
   "Penny": {
    "source": "záloha",
-   "count": 26
+   "count": 18
   },
   "COOP": {
    "source": "záloha",
-   "count": 10
+   "count": 20
   }
  },
  "items": [
@@ -66,20 +65,6 @@
    "brand": "Březňák"
   },
   {
-   "name": "Pivo světlé výčepní Budweiser Budvar",
-   "volume": "0.5 l",
-   "volume_l": 0.5,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 9.9,
-   "price_per_l": 19.8,
-   "valid_from": null,
-   "valid_to": "2026-12-02",
-   "validity_text": "zítra končí",
-   "note": "+3 Kč záloha na láhev",
-   "brand": "Budvar"
-  },
-  {
    "name": "Zubr Grand",
    "volume": "0,5 l",
    "volume_l": 0.5,
@@ -108,20 +93,6 @@
    "brand": "Braník"
   },
   {
-   "name": "Staropramen 10",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 9.9,
-   "price_per_l": 19.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 16,90 Kč; jen supermarkety",
-   "brand": "Staropramen"
-  },
-  {
    "name": "Braník",
    "volume": "0,5 l",
    "volume_l": 0.5,
@@ -136,20 +107,6 @@
    "brand": "Braník"
   },
   {
-   "name": "Pivo světlé výčepní 10° Braník",
-   "volume": "0.5 l",
-   "volume_l": 0.5,
-   "shop": "Penny Market",
-   "chain": "Penny",
-   "price": 9.9,
-   "price_per_l": 19.8,
-   "valid_from": null,
-   "valid_to": "2026-12-01",
-   "validity_text": "dnes končí",
-   "note": "+3 Kč záloha na láhev",
-   "brand": "Braník"
-  },
-  {
    "name": "Pivo světlý ležák 11° Jedenáctka Braník",
    "volume": "0.5 l",
    "volume_l": 0.5,
@@ -157,25 +114,11 @@
    "chain": "Penny",
    "price": 9.9,
    "price_per_l": 19.8,
-   "valid_from": "2026-12-02",
+   "valid_from": null,
    "valid_to": "2026-12-08",
-   "validity_text": "st 2. 12. – út 8. 12.",
+   "validity_text": "do úterý 8. 12.",
    "note": "+3 Kč záloha na láhev, do vyprodání zásob",
    "brand": "Braník"
-  },
-  {
-   "name": "Pivo světlé výčepní Budweiser Budvar",
-   "volume": "0.5 l",
-   "volume_l": 0.5,
-   "shop": "Penny Market",
-   "chain": "Penny",
-   "price": 9.9,
-   "price_per_l": 19.8,
-   "valid_from": null,
-   "valid_to": "2026-12-01",
-   "validity_text": "dnes končí",
-   "note": "+3 Kč záloha na láhev",
-   "brand": "Budvar"
   },
   {
    "name": "Pivo světlé výčepní Originál Královská 10° Krušovice",
@@ -185,9 +128,9 @@
    "chain": "Penny",
    "price": 9.9,
    "price_per_l": 19.8,
-   "valid_from": "2026-12-02",
+   "valid_from": null,
    "valid_to": "2026-12-08",
-   "validity_text": "st 2. 12. – út 8. 12.",
+   "validity_text": "do úterý 8. 12.",
    "note": "plech",
    "brand": "Krušovice"
   },
@@ -206,20 +149,6 @@
    "brand": "Pardál"
   },
   {
-   "name": "Braník Pivo výčepní světlé 2,0l",
-   "volume": "2 l",
-   "volume_l": "2",
-   "shop": "Billa",
-   "chain": "Billa",
-   "price": 39.9,
-   "price_per_l": 19.95,
-   "valid_from": null,
-   "valid_to": null,
-   "validity_text": null,
-   "note": "původně 49,90 Kč",
-   "brand": "Braník"
-  },
-  {
    "name": "Březňák",
    "volume": "2 l",
    "volume_l": 2.0,
@@ -232,20 +161,6 @@
    "validity_text": "2. 12. – 8. 12.",
    "note": "původně 57,90 Kč; jen hypermarkety",
    "brand": "Březňák"
-  },
-  {
-   "name": "Braník",
-   "volume": "2 l",
-   "volume_l": 2.0,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 39.9,
-   "price_per_l": 19.95,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 49,90 Kč; jen supermarkety",
-   "brand": "Braník"
   },
   {
    "name": "Pivo světlé výčepní 10° Braník",
@@ -262,6 +177,20 @@
    "brand": "Braník"
   },
   {
+   "name": "Pivo světlé výčepní 10° Primus",
+   "volume": "0.5 l",
+   "volume_l": 0.5,
+   "shop": "COOP",
+   "chain": "COOP",
+   "price": 10.5,
+   "price_per_l": 21.0,
+   "valid_from": null,
+   "valid_to": "2026-12-15",
+   "validity_text": "do úterý 15. 12.",
+   "note": "+3 Kč záloha na láhev",
+   "brand": "Primus"
+  },
+  {
    "name": "Braník 11",
    "volume": "2 l",
    "volume_l": 2.0,
@@ -276,36 +205,8 @@
    "brand": "Braník"
   },
   {
-   "name": "Bruncvík – Pivo polotmavý ležák",
-   "volume": "0,5 l vratná láhev",
-   "volume_l": 0.5,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
-   "price": 10.9,
-   "price_per_l": 21.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": null,
-   "brand": null
-  },
-  {
-   "name": "Krušovice 10 – Pivo světlé výčepní",
-   "volume": "0,5 l vratná láhev",
-   "volume_l": 0.5,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
-   "price": 10.9,
-   "price_per_l": 21.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 16,90",
-   "brand": "Krušovice"
-  },
-  {
-   "name": "Pivo světlý ležák 11° Excelent",
-   "volume": "0.5 l",
+   "name": "EXCELENT 11",
+   "volume": "0,5 l",
    "volume_l": 0.5,
    "shop": "Lidl",
    "chain": "Lidl",
@@ -313,8 +214,8 @@
    "price_per_l": 21.8,
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06",
-   "validity_text": "čt 3. 12. – ne 6. 12.",
-   "note": "+3 Kč záloha na láhev",
+   "validity_text": "3. 12. – 6. 12.",
+   "note": "původně 20,90 Kč",
    "brand": "Excelent"
   },
   {
@@ -381,9 +282,9 @@
    "chain": "Penny",
    "price": 10.9,
    "price_per_l": 21.8,
-   "valid_from": "2026-12-02",
+   "valid_from": null,
    "valid_to": "2026-12-08",
-   "validity_text": "st 2. 12. – út 8. 12.",
+   "validity_text": "do úterý 8. 12.",
    "note": "+3 Kč záloha na láhev",
    "brand": "Budvar"
   },
@@ -395,25 +296,11 @@
    "chain": "Penny",
    "price": 10.9,
    "price_per_l": 21.8,
-   "valid_from": "2026-12-02",
+   "valid_from": null,
    "valid_to": "2026-12-08",
-   "validity_text": "st 2. 12. – út 8. 12.",
+   "validity_text": "do úterý 8. 12.",
    "note": "+3 Kč záloha na láhev, do vyprodání zásob",
    "brand": "Svijany"
-  },
-  {
-   "name": "Braník 11 Světlý ležák",
-   "volume": "2 l",
-   "volume_l": 2.0,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 44.9,
-   "price_per_l": 22.45,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 69,90 Kč; jen hypermarkety",
-   "brand": "Braník"
   },
   {
    "name": "Zlatopramen 11 – Pivo světlý ležák",
@@ -437,10 +324,10 @@
    "chain": "Albert",
    "price": 34.9,
    "price_per_l": 23.27,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 54,90 Kč",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "validity_text": "2. 12. – 8. 12.",
+   "note": "původně 54,90 Kč; jen supermarkety",
    "brand": "Zlatopramen"
   },
   {
@@ -451,25 +338,11 @@
    "chain": "Penny",
    "price": 34.9,
    "price_per_l": 23.27,
-   "valid_from": "2026-12-02",
+   "valid_from": null,
    "valid_to": "2026-12-08",
-   "validity_text": "st 2. 12. – út 8. 12.",
+   "validity_text": "do úterý 8. 12.",
    "note": "pet láhev, do vyprodání zásob",
    "brand": "Zlatopramen"
-  },
-  {
-   "name": "Excelent 11 – Pivo světlý ležák",
-   "volume": "0,5 l vratná láhev",
-   "volume_l": 0.5,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
-   "price": 11.9,
-   "price_per_l": 23.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 20,90",
-   "brand": "Excelent"
   },
   {
    "name": "Pardál Echt – Pivo světlý ležák",
@@ -486,8 +359,8 @@
    "brand": "Pardál"
   },
   {
-   "name": "Pivo Strong Perlenbacher",
-   "volume": "0.5 l",
+   "name": "ARGUS Pivo z čerstvého chmele",
+   "volume": "0,5 l",
    "volume_l": 0.5,
    "shop": "Lidl",
    "chain": "Lidl",
@@ -495,13 +368,13 @@
    "price_per_l": 23.8,
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06",
-   "validity_text": "čt 3. 12. – ne 6. 12.",
-   "note": "plech",
-   "brand": "Perlenbacher"
+   "validity_text": "3. 12. – 6. 12.",
+   "note": null,
+   "brand": "Argus"
   },
   {
-   "name": "Pivo světlý ležák Čerstvý chmel Argus",
-   "volume": "0.5 l",
+   "name": "PERLENBACHER Strong",
+   "volume": "0,5 l",
    "volume_l": 0.5,
    "shop": "Lidl",
    "chain": "Lidl",
@@ -509,9 +382,9 @@
    "price_per_l": 23.8,
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06",
-   "validity_text": "čt 3. 12. – ne 6. 12.",
-   "note": "+3 Kč záloha na láhev",
-   "brand": "Argus"
+   "validity_text": "3. 12. – 6. 12.",
+   "note": "původně 17,90 Kč",
+   "brand": "Perlenbacher"
   },
   {
    "name": "Budvar Nealko pivo 0,5l",
@@ -554,34 +427,6 @@
    "validity_text": null,
    "note": "původně 16,90 Kč",
    "brand": "Staropramen"
-  },
-  {
-   "name": "Starobrno Tradiční světlé výčepní lahev 0,5l",
-   "volume": "0,5 l",
-   "volume_l": "0.5",
-   "shop": "Billa",
-   "chain": "Billa",
-   "price": 11.9,
-   "price_per_l": 23.8,
-   "valid_from": null,
-   "valid_to": null,
-   "validity_text": null,
-   "note": "původně 16,90 Kč",
-   "brand": "Starobrno"
-  },
-  {
-   "name": "Svijanský Máz 11 % 0,5l",
-   "volume": "0,5 l",
-   "volume_l": "0.5",
-   "shop": "Billa",
-   "chain": "Billa",
-   "price": 11.9,
-   "price_per_l": 23.8,
-   "valid_from": null,
-   "valid_to": null,
-   "validity_text": null,
-   "note": "původně 19,90 Kč",
-   "brand": "Svijany"
   },
   {
    "name": "Staropramen Nealko pivo světlé 0,5l",
@@ -668,34 +513,6 @@
    "brand": "Starobrno"
   },
   {
-   "name": "Zlatý Bažant",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 11.9,
-   "price_per_l": 23.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 23,90 Kč; jen supermarkety",
-   "brand": "Zlatý Bažant"
-  },
-  {
-   "name": "Lobkowicz Premium",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 11.9,
-   "price_per_l": 23.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 21,90 Kč; jen supermarkety",
-   "brand": "Lobkowicz"
-  },
-  {
    "name": "Pivo světlý ležák 12° Zlatý Bažant",
    "volume": "0.5 l",
    "volume_l": 0.5,
@@ -703,53 +520,11 @@
    "chain": "Penny",
    "price": 11.9,
    "price_per_l": 23.8,
-   "valid_from": "2026-12-02",
+   "valid_from": null,
    "valid_to": "2026-12-08",
-   "validity_text": "st 2. 12. – út 8. 12.",
+   "validity_text": "do úterý 8. 12.",
    "note": "+3 Kč záloha na láhev",
    "brand": "Zlatý Bažant"
-  },
-  {
-   "name": "Pivo světlé výčepní Budweiser Budvar",
-   "volume": "0.5 l",
-   "volume_l": 0.5,
-   "shop": "COOP",
-   "chain": "COOP",
-   "price": 11.9,
-   "price_per_l": 23.8,
-   "valid_from": null,
-   "valid_to": "2026-12-01",
-   "validity_text": "dnes končí",
-   "note": "+3 Kč záloha na láhev",
-   "brand": "Budvar"
-  },
-  {
-   "name": "Zubr Gold – Pivo světlé výčepní",
-   "volume": "0,5 l vratná láhev",
-   "volume_l": 0.5,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
-   "price": 12.9,
-   "price_per_l": 25.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": null,
-   "brand": "Zubr"
-  },
-  {
-   "name": "Staropramen Ležák – Pivo světlý ležák",
-   "volume": "0,5 l vratná láhev",
-   "volume_l": 0.5,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
-   "price": 12.9,
-   "price_per_l": 25.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": null,
-   "brand": "Staropramen"
   },
   {
    "name": "Pernštejn Hořká 12 ze sklepa – světlý ležák",
@@ -766,7 +541,7 @@
    "brand": null
   },
   {
-   "name": "Velkopopovický Kozel 10 pivo výčepní světlé 500ml",
+   "name": "Gambrinus Originál 10 pivo výčepní světlé 0,5l",
    "volume": "0,5 l",
    "volume_l": "0.5",
    "shop": "Billa",
@@ -776,22 +551,8 @@
    "valid_from": null,
    "valid_to": null,
    "validity_text": null,
-   "note": "původně 17,90 Kč",
-   "brand": "Kozel"
-  },
-  {
-   "name": "Březňák pivo výčepní světlé 0,5l",
-   "volume": "0,5 l",
-   "volume_l": "0.5",
-   "shop": "Billa",
-   "chain": "Billa",
-   "price": 12.9,
-   "price_per_l": 25.8,
-   "valid_from": null,
-   "valid_to": null,
-   "validity_text": null,
-   "note": "původně 17,90 Kč",
-   "brand": "Březňák"
+   "note": "původně 16,90 Kč",
+   "brand": "Gambrinus"
   },
   {
    "name": "Litovel Světlé výčepní pivo 0,5l",
@@ -811,48 +572,6 @@
    "name": "Velkopopovický Kozel 10",
    "volume": "0,5 l",
    "volume_l": 0.5,
-   "shop": "Tesco",
-   "chain": "Tesco",
-   "price": 12.9,
-   "price_per_l": 25.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": null,
-   "brand": "Kozel"
-  },
-  {
-   "name": "Gambrinus Originál 10",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Tesco",
-   "chain": "Tesco",
-   "price": 12.9,
-   "price_per_l": 25.8,
-   "valid_from": "2026-11-18",
-   "valid_to": "2026-12-01",
-   "validity_text": "18. 11. – 1. 12.",
-   "note": "s Clubcard; původně 16,90 Kč; jen hypermarkety",
-   "brand": "Gambrinus"
-  },
-  {
-   "name": "Gambrinus Original 10",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 12.9,
-   "price_per_l": 25.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 16,90 Kč; jen hypermarkety",
-   "brand": "Gambrinus"
-  },
-  {
-   "name": "Velkopopovický Kozel 10",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
    "shop": "Albert",
    "chain": "Albert",
    "price": 12.9,
@@ -862,20 +581,6 @@
    "validity_text": "2. 12. – 8. 12.",
    "note": "původně 17,90 Kč",
    "brand": "Kozel"
-  },
-  {
-   "name": "Gambrinus Original 10 světlé výčepní pivo",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 12.9,
-   "price_per_l": 25.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 16,90 Kč; jen supermarkety",
-   "brand": "Gambrinus"
   },
   {
    "name": "Staropramen Nealko",
@@ -892,20 +597,6 @@
    "brand": "Staropramen"
   },
   {
-   "name": "Pivo světlé výčepní 10° Velkopopovický Kozel",
-   "volume": "0.5 l",
-   "volume_l": 0.5,
-   "shop": "Penny Market",
-   "chain": "Penny",
-   "price": 12.9,
-   "price_per_l": 25.8,
-   "valid_from": null,
-   "valid_to": "2026-12-01",
-   "validity_text": "dnes končí",
-   "note": "+3 Kč záloha na láhev, do vyprodání zásob",
-   "brand": "Kozel"
-  },
-  {
    "name": "Pivo světlý ležák 11° Šerák Holba",
    "volume": "0.5 l",
    "volume_l": 0.5,
@@ -913,25 +604,11 @@
    "chain": "Penny",
    "price": 12.9,
    "price_per_l": 25.8,
-   "valid_from": "2026-12-02",
+   "valid_from": null,
    "valid_to": "2026-12-08",
-   "validity_text": "st 2. 12. – út 8. 12.",
+   "validity_text": "do úterý 8. 12.",
    "note": "+3 Kč záloha na láhev, do vyprodání zásob",
    "brand": "Holba"
-  },
-  {
-   "name": "Pivo světlý ležák 11° Grand Pivovar Zubr",
-   "volume": "0.5 l",
-   "volume_l": 0.5,
-   "shop": "Penny Market",
-   "chain": "Penny",
-   "price": 12.9,
-   "price_per_l": 25.8,
-   "valid_from": null,
-   "valid_to": "2026-12-01",
-   "validity_text": "dnes končí",
-   "note": "+3 Kč záloha na láhev, do vyprodání zásob",
-   "brand": "Zubr"
   },
   {
    "name": "Pivo světlý ležák 12° Staropramen",
@@ -941,66 +618,52 @@
    "chain": "Penny",
    "price": 12.9,
    "price_per_l": 25.8,
-   "valid_from": "2026-12-02",
+   "valid_from": null,
    "valid_to": "2026-12-08",
-   "validity_text": "st 2. 12. – út 8. 12.",
+   "validity_text": "do úterý 8. 12.",
    "note": "+3 Kč záloha na láhev, do vyprodání zásob",
    "brand": "Staropramen"
   },
   {
-   "name": "Krušovice 12 – Pivo světlý ležák",
-   "volume": "1,5 l PET láhev",
-   "volume_l": 1.5,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
-   "price": 39.9,
-   "price_per_l": 26.6,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": null,
-   "brand": "Krušovice"
-  },
-  {
-   "name": "Pivo světlý ležák Královský 12° Krušovice",
-   "volume": "1.5 l",
-   "volume_l": 1.5,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 39.9,
-   "price_per_l": 26.6,
+   "name": "Pivo světlé výčepní Originál 10° Gambrinus",
+   "volume": "0.5 l",
+   "volume_l": 0.5,
+   "shop": "COOP",
+   "chain": "COOP",
+   "price": 12.9,
+   "price_per_l": 25.8,
    "valid_from": null,
-   "valid_to": "2026-12-02",
-   "validity_text": "zítra končí",
-   "note": "pet láhev",
-   "brand": "Krušovice"
+   "valid_to": "2026-12-15",
+   "validity_text": "do úterý 15. 12.",
+   "note": "+3 Kč záloha na láhev",
+   "brand": "Gambrinus"
   },
   {
-   "name": "Pivo světlý ležák Královský 12° Krušovice",
-   "volume": "1.5 l",
-   "volume_l": 1.5,
-   "shop": "Penny Market",
-   "chain": "Penny",
-   "price": 39.9,
-   "price_per_l": 26.6,
+   "name": "Pivo světlé výčepní 10° Velkopopovický Kozel",
+   "volume": "0.5 l",
+   "volume_l": 0.5,
+   "shop": "COOP",
+   "chain": "COOP",
+   "price": 12.9,
+   "price_per_l": 25.8,
    "valid_from": null,
-   "valid_to": "2026-12-01",
-   "validity_text": "dnes končí",
-   "note": "pet láhev",
-   "brand": "Krušovice"
+   "valid_to": "2026-12-15",
+   "validity_text": "do úterý 15. 12.",
+   "note": "+3 Kč záloha na láhev",
+   "brand": "Kozel"
   },
   {
-   "name": "Staropramen 10 6pack",
-   "volume": "6× 0,5 l",
-   "volume_l": 3.0,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 79.9,
-   "price_per_l": 26.64,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 129,90 Kč; jen hypermarkety",
+   "name": "Pivo světlé výčepní 10° Staropramen",
+   "volume": "0.5 l",
+   "volume_l": 0.5,
+   "shop": "COOP",
+   "chain": "COOP",
+   "price": 12.9,
+   "price_per_l": 25.8,
+   "valid_from": null,
+   "valid_to": "2026-12-15",
+   "validity_text": "do úterý 15. 12.",
+   "note": "+3 Kč záloha na láhev",
    "brand": "Staropramen"
   },
   {
@@ -1060,8 +723,8 @@
    "brand": "Radegast"
   },
   {
-   "name": "Pivo světlý ležák 11° Svijanský Máz Svijany",
-   "volume": "0.5 l",
+   "name": "SVIJANSKÝ MÁZ",
+   "volume": "0,5 l",
    "volume_l": 0.5,
    "shop": "Lidl",
    "chain": "Lidl",
@@ -1069,37 +732,9 @@
    "price_per_l": 27.8,
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06",
-   "validity_text": "čt 3. 12. – ne 6. 12.",
-   "note": "retro edice, plech",
+   "validity_text": "3. 12. – 6. 12.",
+   "note": null,
    "brand": "Svijany"
-  },
-  {
-   "name": "Hostan Hradní pivo světlý ležák 0,5l",
-   "volume": "0,5 l",
-   "volume_l": "0.5",
-   "shop": "Billa",
-   "chain": "Billa",
-   "price": 13.9,
-   "price_per_l": 27.8,
-   "valid_from": null,
-   "valid_to": null,
-   "validity_text": null,
-   "note": "původně 20,90 Kč",
-   "brand": null
-  },
-  {
-   "name": "Starobrno Medium pivo ležák světlý 0,5l",
-   "volume": "0,5 l",
-   "volume_l": "0.5",
-   "shop": "Billa",
-   "chain": "Billa",
-   "price": 13.9,
-   "price_per_l": 27.8,
-   "valid_from": null,
-   "valid_to": null,
-   "validity_text": null,
-   "note": "původně 19,90 Kč",
-   "brand": "Starobrno"
   },
   {
    "name": "Staropramen 11 pivo ležák světlý 0,5l",
@@ -1128,62 +763,6 @@
    "validity_text": "2. 12. – 24. 12.",
    "note": "s Clubcard; původně 17,90 Kč",
    "brand": "Radegast"
-  },
-  {
-   "name": "Krušovice Original 10",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Tesco",
-   "chain": "Tesco",
-   "price": 13.9,
-   "price_per_l": 27.8,
-   "valid_from": "2026-11-18",
-   "valid_to": "2026-12-01",
-   "validity_text": "18. 11. – 1. 12.",
-   "note": "s Clubcard; původně 21,90 Kč; jen supermarkety",
-   "brand": "Krušovice"
-  },
-  {
-   "name": "Svijanský Máz",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 13.9,
-   "price_per_l": 27.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 22,90 Kč",
-   "brand": "Svijany"
-  },
-  {
-   "name": "Cool 0,0 Grep",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 13.9,
-   "price_per_l": 27.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 23,90 Kč",
-   "brand": null
-  },
-  {
-   "name": "Birell Světlý",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 13.9,
-   "price_per_l": 27.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 20,90 Kč; jen hypermarkety",
-   "brand": "Birell"
   },
   {
    "name": "Krušovice Hořké nealko",
@@ -1221,67 +800,11 @@
    "chain": "Penny",
    "price": 13.9,
    "price_per_l": 27.8,
-   "valid_from": "2026-12-02",
-   "valid_to": "2026-12-08",
-   "validity_text": "st 2. 12. – út 8. 12.",
-   "note": "+3 Kč záloha na láhev",
-   "brand": "Radegast"
-  },
-  {
-   "name": "Pivo světlé výčepní Rázná 10° Radegast",
-   "volume": "0.5 l",
-   "volume_l": 0.5,
-   "shop": "COOP",
-   "chain": "COOP",
-   "price": 13.9,
-   "price_per_l": 27.8,
    "valid_from": null,
-   "valid_to": "2026-12-01",
-   "validity_text": "dnes končí",
+   "valid_to": "2026-12-08",
+   "validity_text": "do úterý 8. 12.",
    "note": "+3 Kč záloha na láhev",
    "brand": "Radegast"
-  },
-  {
-   "name": "Krušovice 0,5 l plech",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Tesco",
-   "chain": "Tesco",
-   "price": 14.9,
-   "price_per_l": 27.8,
-   "valid_from": "2026-11-18",
-   "valid_to": "2026-12-01",
-   "validity_text": "18. 11. – 1. 12.",
-   "note": "s Clubcard; původně 22,90 Kč; jen hypermarkety",
-   "brand": "Krušovice"
-  },
-  {
-   "name": "Krušovice Ležák",
-   "volume": "1,5 l",
-   "volume_l": 1.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 43.9,
-   "price_per_l": 29.27,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 58,90 Kč; jen supermarkety",
-   "brand": "Krušovice"
-  },
-  {
-   "name": "Braník – Pivo světlý ležák",
-   "volume": "0,5 l plech",
-   "volume_l": 0.5,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
-   "price": 14.9,
-   "price_per_l": 29.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": null,
-   "brand": "Braník"
   },
   {
    "name": "Krušovice Bohém – pivo",
@@ -1298,7 +821,7 @@
    "brand": "Krušovice"
   },
   {
-   "name": "Staropramen 12 pivo ležák světlý 0,5l",
+   "name": "Birell Světlý nealkoholické pivo 0,5l",
    "volume": "0,5 l",
    "volume_l": "0.5",
    "shop": "Billa",
@@ -1309,7 +832,21 @@
    "valid_to": null,
    "validity_text": null,
    "note": "původně 20,90 Kč",
-   "brand": "Staropramen"
+   "brand": "Birell"
+  },
+  {
+   "name": "Gambrinus Dry 0,5l",
+   "volume": "0,5 l",
+   "volume_l": "0.5",
+   "shop": "Billa",
+   "chain": "Billa",
+   "price": 14.9,
+   "price_per_l": 29.8,
+   "valid_from": null,
+   "valid_to": null,
+   "validity_text": null,
+   "note": "původně 17,90 Kč",
+   "brand": "Gambrinus"
   },
   {
    "name": "Krušovice 12 sklo 0,5l",
@@ -1366,34 +903,6 @@
    "validity_text": null,
    "note": "s Clubcard; původně 19,90 Kč; jen hypermarkety",
    "brand": "Holba"
-  },
-  {
-   "name": "Braník 10 Světlý",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 14.9,
-   "price_per_l": 29.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 19,90 Kč; jen hypermarkety",
-   "brand": "Braník"
-  },
-  {
-   "name": "Mustang Hořký 12",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 14.9,
-   "price_per_l": 29.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 21,90 Kč; jen hypermarkety",
-   "brand": null
   },
   {
    "name": "Zlatý Bažant",
@@ -1466,22 +975,8 @@
    "brand": "Zlatopramen"
   },
   {
-   "name": "Pivo světlý ležák 12° Patron Gambrinus",
-   "volume": "0.5 l",
-   "volume_l": 0.5,
-   "shop": "Penny Market",
-   "chain": "Penny",
-   "price": 14.9,
-   "price_per_l": 29.8,
-   "valid_from": null,
-   "valid_to": "2026-12-01",
-   "validity_text": "dnes končí",
-   "note": "+3 Kč záloha na láhev, do vyprodání zásob",
-   "brand": "Gambrinus"
-  },
-  {
-   "name": "Pivo světlé výčepní Originál 10° Gambrinus",
-   "volume": "6x 0.5 l",
+   "name": "GAMBRINUS 10 Originál",
+   "volume": "6× 0,5 l",
    "volume_l": 3.0,
    "shop": "Lidl",
    "chain": "Lidl",
@@ -1489,9 +984,23 @@
    "price_per_l": 29.97,
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06",
-   "validity_text": "čt 3. 12. – ne 6. 12.",
-   "note": "plech",
+   "validity_text": "3. 12. – 6. 12.",
+   "note": null,
    "brand": "Gambrinus"
+  },
+  {
+   "name": "VELKOPOPOVICKÝ KOZEL 11",
+   "volume": "6 x 0,5 l",
+   "volume_l": 3.0,
+   "shop": "Lidl",
+   "chain": "Lidl",
+   "price": 89.9,
+   "price_per_l": 29.97,
+   "valid_from": "2026-12-09",
+   "valid_to": "2026-12-13",
+   "validity_text": "9. 12. – 13. 12.",
+   "note": null,
+   "brand": "Kozel"
   },
   {
    "name": "Gambrinus Original 10 6pack",
@@ -1501,10 +1010,10 @@
    "chain": "Albert",
    "price": 89.9,
    "price_per_l": 29.97,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 134,90 Kč",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "validity_text": "2. 12. – 8. 12.",
+   "note": "původně 134,90 Kč; jen supermarkety",
    "brand": "Gambrinus"
   },
   {
@@ -1522,20 +1031,6 @@
    "brand": null
   },
   {
-   "name": "Svijanský Máz – Pivo světlý ležák",
-   "volume": "0,5 l plech",
-   "volume_l": 0.5,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
-   "price": 15.9,
-   "price_per_l": 31.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": null,
-   "brand": "Svijany"
-  },
-  {
    "name": "Starobrno Medium – Pivo světlý ležák",
    "volume": "0,5 l plech",
    "volume_l": 0.5,
@@ -1548,34 +1043,6 @@
    "validity_text": "2. 12. – 8. 12.",
    "note": "původně 23,90",
    "brand": "Starobrno"
-  },
-  {
-   "name": "Pivo světlý ležák 11° Medium Velkopopovický Kozel",
-   "volume": "0.5 l",
-   "volume_l": 0.5,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 15.9,
-   "price_per_l": 31.8,
-   "valid_from": null,
-   "valid_to": "2026-12-02",
-   "validity_text": "zítra končí",
-   "note": "+3 Kč záloha na láhev",
-   "brand": "Kozel"
-  },
-  {
-   "name": "Staropramen 10 pivo výčepní světlé 0,5l",
-   "volume": "0,5 l",
-   "volume_l": "0.5",
-   "shop": "Billa",
-   "chain": "Billa",
-   "price": 15.9,
-   "price_per_l": 31.8,
-   "valid_from": null,
-   "valid_to": null,
-   "validity_text": null,
-   "note": "původně 21,90 Kč",
-   "brand": "Staropramen"
   },
   {
    "name": "Braník Pivo výčepní světlé 0,5l",
@@ -1606,20 +1073,6 @@
    "brand": "Litovel"
   },
   {
-   "name": "Staropramen Nealko pivo světlé 0,5l",
-   "volume": "0,5 l",
-   "volume_l": "0.5",
-   "shop": "Billa",
-   "chain": "Billa",
-   "price": 15.9,
-   "price_per_l": 31.8,
-   "valid_from": null,
-   "valid_to": null,
-   "validity_text": null,
-   "note": "původně 20,90 Kč",
-   "brand": "Staropramen"
-  },
-  {
    "name": "Litovel",
    "volume": "0,5 l",
    "volume_l": 0.5,
@@ -1648,20 +1101,6 @@
    "brand": "Staropramen"
   },
   {
-   "name": "Velkopopovický Kozel 11",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Tesco",
-   "chain": "Tesco",
-   "price": 15.9,
-   "price_per_l": 31.8,
-   "valid_from": "2026-11-18",
-   "valid_to": "2026-12-01",
-   "validity_text": "18. 11. – 1. 12.",
-   "note": "původně 19,90 Kč",
-   "brand": "Kozel"
-  },
-  {
    "name": "Gambrinus Patron 12",
    "volume": "0,5 l",
    "volume_l": 0.5,
@@ -1688,20 +1127,6 @@
    "validity_text": "25. 11. – 8. 12.",
    "note": "s Clubcard; původně 23,90 Kč; jen supermarkety",
    "brand": "Staropramen"
-  },
-  {
-   "name": "Krušovice 11",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 15.9,
-   "price_per_l": 31.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 23,90 Kč; jen hypermarkety",
-   "brand": "Krušovice"
   },
   {
    "name": "Braník 11",
@@ -1746,34 +1171,6 @@
    "brand": "Krušovice"
   },
   {
-   "name": "Mustang Hořký 12",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 15.9,
-   "price_per_l": 31.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 26,90 Kč; jen supermarkety",
-   "brand": null
-  },
-  {
-   "name": "Starobrno Medium",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 15.9,
-   "price_per_l": 31.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 23,90 Kč; jen supermarkety",
-   "brand": "Starobrno"
-  },
-  {
    "name": "Krušovice 12",
    "volume": "0,5 l",
    "volume_l": 0.5,
@@ -1795,9 +1192,9 @@
    "chain": "Penny",
    "price": 15.9,
    "price_per_l": 31.8,
-   "valid_from": "2026-12-02",
+   "valid_from": null,
    "valid_to": "2026-12-08",
-   "validity_text": "st 2. 12. – út 8. 12.",
+   "validity_text": "do úterý 8. 12.",
    "note": "+3 Kč záloha na láhev",
    "brand": "Kozel"
   },
@@ -1809,24 +1206,24 @@
    "chain": "Penny",
    "price": 15.9,
    "price_per_l": 31.8,
-   "valid_from": "2026-12-02",
+   "valid_from": null,
    "valid_to": "2026-12-08",
-   "validity_text": "st 2. 12. – út 8. 12.",
+   "validity_text": "do úterý 8. 12.",
    "note": "plech",
    "brand": "Krušovice"
   },
   {
-   "name": "Pivo Velkopopovický Kozel",
-   "volume": "0.5 l",
-   "volume_l": 0.5,
-   "shop": "COOP",
-   "chain": "COOP",
-   "price": 15.9,
-   "price_per_l": 31.8,
+   "name": "Velkopopovický Kozel 10 pivo výčepní světlé 6 x 0,5l (3l)",
+   "volume": "3 l",
+   "volume_l": "3",
+   "shop": "Billa",
+   "chain": "Billa",
+   "price": 96.9,
+   "price_per_l": 32.3,
    "valid_from": null,
-   "valid_to": "2026-12-01",
-   "validity_text": "dnes končí",
-   "note": "vybrané druhy, +3 Kč záloha na láhev",
+   "valid_to": null,
+   "validity_text": null,
+   "note": "původně 155,00 Kč",
    "brand": "Kozel"
   },
   {
@@ -1842,34 +1239,6 @@
    "validity_text": "11. 11. – 3. 1.",
    "note": "původně 153,00 Kč; jen hypermarkety",
    "brand": "Radegast"
-  },
-  {
-   "name": "Velkopopovický Kozel 10 6pack",
-   "volume": "6× 0,5 l",
-   "volume_l": 3.0,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 99.9,
-   "price_per_l": 33.3,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 147,00 Kč; jen supermarkety",
-   "brand": "Kozel"
-  },
-  {
-   "name": "Budweiser Budvar – Pivo světlý ležák",
-   "volume": "8x0,5 l vratná láhev",
-   "volume_l": 4.0,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
-   "price": 134.9,
-   "price_per_l": 33.73,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": null,
-   "brand": "Budvar"
   },
   {
    "name": "Budweiser Budvar Original 8pack",
@@ -1942,7 +1311,7 @@
    "brand": "Svijany"
   },
   {
-   "name": "Budvar Výčepní světlé pivo 0,5l",
+   "name": "Staropramen 12 pivo ležák světlý 0,5l",
    "volume": "0,5 l",
    "volume_l": "0.5",
    "shop": "Billa",
@@ -1953,7 +1322,7 @@
    "valid_to": null,
    "validity_text": null,
    "note": "původně 25,90 Kč",
-   "brand": "Budvar"
+   "brand": "Staropramen"
   },
   {
    "name": "ZUBR Gold 0,5l",
@@ -2010,34 +1379,6 @@
    "validity_text": null,
    "note": "s Clubcard; původně 24,90 Kč; jen hypermarkety",
    "brand": "Kozel"
-  },
-  {
-   "name": "Staropramen 12",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Tesco",
-   "chain": "Tesco",
-   "price": 16.9,
-   "price_per_l": 33.8,
-   "valid_from": "2026-11-18",
-   "valid_to": "2026-12-01",
-   "validity_text": "18. 11. – 1. 12.",
-   "note": "s Clubcard; původně 26,90 Kč",
-   "brand": "Staropramen"
-  },
-  {
-   "name": "Gambrinus Patron 12",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 16.9,
-   "price_per_l": 33.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 26,90 Kč; jen hypermarkety",
-   "brand": "Gambrinus"
   },
   {
    "name": "Radegast Rázná 10",
@@ -2131,14 +1472,14 @@
    "chain": "Penny",
    "price": 16.9,
    "price_per_l": 33.8,
-   "valid_from": "2026-12-02",
+   "valid_from": null,
    "valid_to": "2026-12-08",
-   "validity_text": "st 2. 12. – út 8. 12.",
+   "validity_text": "do úterý 8. 12.",
    "note": "plech",
    "brand": "Starobrno"
   },
   {
-   "name": "Pivo světlé výčepní 10° Staropramen",
+   "name": "Pivo světlý ležák 12° Velkopopovický Kozel",
    "volume": "0.5 l",
    "volume_l": 0.5,
    "shop": "COOP",
@@ -2146,14 +1487,14 @@
    "price": 16.9,
    "price_per_l": 33.8,
    "valid_from": null,
-   "valid_to": "2026-12-01",
-   "validity_text": "dnes končí",
-   "note": "plech",
-   "brand": "Staropramen"
+   "valid_to": "2026-12-15",
+   "validity_text": "do úterý 15. 12.",
+   "note": "+3 Kč záloha na láhev",
+   "brand": "Kozel"
   },
   {
-   "name": "Pivo světlý ležák Bohém Krušovice",
-   "volume": "8x 0.5 l",
+   "name": "KRUŠOVICE Bohém",
+   "volume": "8× 0,5 l",
    "volume_l": 4.0,
    "shop": "Lidl",
    "chain": "Lidl",
@@ -2161,51 +1502,9 @@
    "price_per_l": 34.98,
    "valid_from": "2026-12-03",
    "valid_to": "2026-12-06",
-   "validity_text": "čt 3. 12. – ne 6. 12.",
-   "note": "plech",
+   "validity_text": "3. 12. – 6. 12.",
+   "note": null,
    "brand": "Krušovice"
-  },
-  {
-   "name": "Gambrinus Originál 10 pivo výčepní světlé 6 x 0,5l (3l)",
-   "volume": "3 l",
-   "volume_l": "3",
-   "shop": "Billa",
-   "chain": "Billa",
-   "price": 106.9,
-   "price_per_l": 35.63,
-   "valid_from": null,
-   "valid_to": null,
-   "validity_text": null,
-   "note": "původně 135,90 Kč",
-   "brand": "Gambrinus"
-  },
-  {
-   "name": "Birell – Nealkoholické pivo za studena chmelený",
-   "volume": "0,5 l plech",
-   "volume_l": 0.5,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
-   "price": 17.9,
-   "price_per_l": 35.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 23,90",
-   "brand": "Birell"
-  },
-  {
-   "name": "Mustang hořký – Pivo světlý ležák",
-   "volume": "0,5 l plech",
-   "volume_l": 0.5,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
-   "price": 17.9,
-   "price_per_l": 35.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 25,90",
-   "brand": null
   },
   {
    "name": "Gambrinus Patron 12 – Pivo světlý ležák",
@@ -2222,7 +1521,7 @@
    "brand": "Gambrinus"
   },
   {
-   "name": "Velkopopovický Kozel 11 pivo ležák světlý 500ml",
+   "name": "Budweiser Budvar Original pivo ležák světlé 0,5l",
    "volume": "0,5 l",
    "volume_l": "0.5",
    "shop": "Billa",
@@ -2232,7 +1531,21 @@
    "valid_from": null,
    "valid_to": null,
    "validity_text": null,
-   "note": "původně 26,90 Kč",
+   "note": "původně 28,90 Kč",
+   "brand": "Budvar"
+  },
+  {
+   "name": "Velkopopovický Kozel Pivo výčepní světlé 10 500ml",
+   "volume": "0,5 l",
+   "volume_l": "0.5",
+   "shop": "Billa",
+   "chain": "Billa",
+   "price": 17.9,
+   "price_per_l": 35.8,
+   "valid_from": null,
+   "valid_to": null,
+   "validity_text": null,
+   "note": "původně 24,90 Kč",
    "brand": "Kozel"
   },
   {
@@ -2313,9 +1626,9 @@
    "chain": "Penny",
    "price": 17.9,
    "price_per_l": 35.8,
-   "valid_from": "2026-12-02",
+   "valid_from": null,
    "valid_to": "2026-12-08",
-   "validity_text": "st 2. 12. – út 8. 12.",
+   "validity_text": "do úterý 8. 12.",
    "note": "plech",
    "brand": "Gambrinus"
   },
@@ -2327,9 +1640,9 @@
    "chain": "Penny",
    "price": 17.9,
    "price_per_l": 35.8,
-   "valid_from": "2026-12-02",
+   "valid_from": null,
    "valid_to": "2026-12-08",
-   "validity_text": "st 2. 12. – út 8. 12.",
+   "validity_text": "do úterý 8. 12.",
    "note": "plech",
    "brand": "Krušovice"
   },
@@ -2341,11 +1654,39 @@
    "chain": "Penny",
    "price": 17.9,
    "price_per_l": 35.8,
-   "valid_from": "2026-12-02",
+   "valid_from": null,
    "valid_to": "2026-12-08",
-   "validity_text": "st 2. 12. – út 8. 12.",
+   "validity_text": "do úterý 8. 12.",
    "note": "plech, do vyprodání zásob",
    "brand": "Krušovice"
+  },
+  {
+   "name": "Pivo světlé výčepní Rázná 10° Radegast",
+   "volume": "0.5 l",
+   "volume_l": 0.5,
+   "shop": "COOP",
+   "chain": "COOP",
+   "price": 17.9,
+   "price_per_l": 35.8,
+   "valid_from": null,
+   "valid_to": "2026-12-15",
+   "validity_text": "do úterý 15. 12.",
+   "note": "plech",
+   "brand": "Radegast"
+  },
+  {
+   "name": "Pivo světlý ležák Ratar Radegast",
+   "volume": "0.5 l",
+   "volume_l": 0.5,
+   "shop": "COOP",
+   "chain": "COOP",
+   "price": 17.9,
+   "price_per_l": 35.8,
+   "valid_from": null,
+   "valid_to": "2026-12-15",
+   "validity_text": "do úterý 15. 12.",
+   "note": "+3 Kč záloha na láhev",
+   "brand": "Radegast"
   },
   {
    "name": "Primátor – Medové pivo Multipack",
@@ -2376,17 +1717,31 @@
    "brand": "Holba"
   },
   {
-   "name": "Bernard 12 – Pivo světlý ležák",
-   "volume": "0,5 l vratná láhev",
-   "volume_l": 0.5,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
+   "name": "Pivo světlý ležák Original Budweiser Budvar",
+   "volume": "8x 0.5 l",
+   "volume_l": 4.0,
+   "shop": "COOP",
+   "chain": "COOP",
+   "price": 149.9,
+   "price_per_l": 37.48,
+   "valid_from": null,
+   "valid_to": "2026-12-15",
+   "validity_text": "do úterý 15. 12.",
+   "note": "+24 Kč záloha na láhve",
+   "brand": "Budvar"
+  },
+  {
+   "name": "Bernard Tradiční ležák 12 světlý 0,5l",
+   "volume": "0,5 l",
+   "volume_l": "0.5",
+   "shop": "Billa",
+   "chain": "Billa",
    "price": 18.9,
    "price_per_l": 37.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": null,
+   "valid_from": null,
+   "valid_to": null,
+   "validity_text": null,
+   "note": "původně 29,90 Kč",
    "brand": "Bernard"
   },
   {
@@ -2446,20 +1801,6 @@
    "brand": "Holba"
   },
   {
-   "name": "Cecilia 11 bezlepkový ležák",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 18.9,
-   "price_per_l": 37.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 25,90 Kč; jen hypermarkety",
-   "brand": null
-  },
-  {
    "name": "Birell",
    "volume": "0,5 l",
    "volume_l": 0.5,
@@ -2502,7 +1843,7 @@
    "brand": "Birell"
   },
   {
-   "name": "Budweiser Budvar Original pivo ležák světlé 0,5l",
+   "name": "Radegast Ryze hořká 12 pivo ležák světlý 0.5l",
    "volume": "0,5 l",
    "volume_l": "0.5",
    "shop": "Billa",
@@ -2512,8 +1853,22 @@
    "valid_from": null,
    "valid_to": null,
    "validity_text": null,
-   "note": "původně 28,90 Kč",
-   "brand": "Budvar"
+   "note": "původně 25,90 Kč",
+   "brand": "Radegast"
+  },
+  {
+   "name": "Excelent 11 prémiový ležák 500ml",
+   "volume": "0,5 l",
+   "volume_l": "0.5",
+   "shop": "Billa",
+   "chain": "Billa",
+   "price": 19.9,
+   "price_per_l": 39.8,
+   "valid_from": null,
+   "valid_to": null,
+   "validity_text": null,
+   "note": "původně 25,90 Kč",
+   "brand": "Excelent"
   },
   {
    "name": "Budvar",
@@ -2528,34 +1883,6 @@
    "validity_text": null,
    "note": "s Clubcard; původně 31,90 Kč",
    "brand": "Budvar"
-  },
-  {
-   "name": "Radegast Ryze Hořká 12",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Tesco",
-   "chain": "Tesco",
-   "price": 19.9,
-   "price_per_l": 39.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": null,
-   "brand": "Radegast"
-  },
-  {
-   "name": "Radegast Ryze hořká 12",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 19.9,
-   "price_per_l": 39.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 25,90 Kč; jen hypermarkety",
-   "brand": "Radegast"
   },
   {
    "name": "Budweiser Budvar Original",
@@ -2586,21 +1913,7 @@
    "brand": "Heineken"
   },
   {
-   "name": "Pivo světlý ležák 12° Ryze hořká Radegast",
-   "volume": "0.5 l",
-   "volume_l": 0.5,
-   "shop": "Penny Market",
-   "chain": "Penny",
-   "price": 19.9,
-   "price_per_l": 39.8,
-   "valid_from": null,
-   "valid_to": "2026-12-01",
-   "validity_text": "dnes končí",
-   "note": "+3 Kč záloha na láhev",
-   "brand": "Radegast"
-  },
-  {
-   "name": "Pivo světlý ležák 12° Patron Gambrinus",
+   "name": "Pivo světlý ležák 11° Medium Velkopopovický Kozel",
    "volume": "0.5 l",
    "volume_l": 0.5,
    "shop": "COOP",
@@ -2608,10 +1921,38 @@
    "price": 19.9,
    "price_per_l": 39.8,
    "valid_from": null,
-   "valid_to": "2026-12-01",
-   "validity_text": "dnes končí",
-   "note": null,
-   "brand": "Gambrinus"
+   "valid_to": "2026-12-15",
+   "validity_text": "do úterý 15. 12.",
+   "note": "plech",
+   "brand": "Kozel"
+  },
+  {
+   "name": "Pivo světlý ležák Original Budweiser Budvar",
+   "volume": "0.5 l",
+   "volume_l": 0.5,
+   "shop": "COOP",
+   "chain": "COOP",
+   "price": 19.9,
+   "price_per_l": 39.8,
+   "valid_from": null,
+   "valid_to": "2026-12-15",
+   "validity_text": "do úterý 15. 12.",
+   "note": "+3 Kč záloha na láhev",
+   "brand": "Budvar"
+  },
+  {
+   "name": "Pivo světlý ležák 33 Budweiser Budvar",
+   "volume": "0.5 l",
+   "volume_l": 0.5,
+   "shop": "COOP",
+   "chain": "COOP",
+   "price": 19.9,
+   "price_per_l": 39.8,
+   "valid_from": null,
+   "valid_to": "2026-12-15",
+   "validity_text": "do úterý 15. 12.",
+   "note": "+3 Kč záloha na láhev",
+   "brand": "Budvar"
   },
   {
    "name": "Pivo světlý ležák 12° Velkopopovický Kozel",
@@ -2639,20 +1980,6 @@
    "valid_to": "2026-12-08",
    "validity_text": "2. 12. – 8. 12.",
    "note": "původně 69,90",
-   "brand": "Birell"
-  },
-  {
-   "name": "Birell 4pack Pomelo & Grep",
-   "volume": "4× 0,33 l",
-   "volume_l": 1.32,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 54.9,
-   "price_per_l": 41.6,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 69,90 Kč; jen hypermarkety",
    "brand": "Birell"
   },
   {
@@ -2768,17 +2095,45 @@
    "brand": "Radegast"
   },
   {
-   "name": "Radegast Ratar",
-   "volume": "0,5 l",
+   "name": "Pivo světlý ležák 12° Ryze hořká Radegast",
+   "volume": "0.5 l",
    "volume_l": 0.5,
-   "shop": "Albert",
-   "chain": "Albert",
+   "shop": "COOP",
+   "chain": "COOP",
    "price": 21.9,
    "price_per_l": 43.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 29,90 Kč; jen supermarkety",
+   "valid_from": null,
+   "valid_to": "2026-12-15",
+   "validity_text": "do úterý 15. 12.",
+   "note": "plech",
+   "brand": "Radegast"
+  },
+  {
+   "name": "Pivo polotmavý ležák 12° Temně hořká Radegast",
+   "volume": "0.5 l",
+   "volume_l": 0.5,
+   "shop": "COOP",
+   "chain": "COOP",
+   "price": 21.9,
+   "price_per_l": 43.8,
+   "valid_from": null,
+   "valid_to": "2026-12-15",
+   "validity_text": "do úterý 15. 12.",
+   "note": "plech",
+   "brand": "Radegast"
+  },
+  {
+   "name": "Pivo polotmavé Drsná 15° Radegast",
+   "volume": "0.5 l",
+   "volume_l": 0.5,
+   "shop": "COOP",
+   "chain": "COOP",
+   "price": 21.9,
+   "price_per_l": 43.8,
+   "valid_from": null,
+   "valid_to": "2026-12-15",
+   "validity_text": "do úterý 15. 12.",
+   "note": "+3 Kč záloha na láhev",
    "brand": "Radegast"
   },
   {
@@ -2808,34 +2163,6 @@
    "validity_text": null,
    "note": "původně 31,90 Kč",
    "brand": "Stella Artois"
-  },
-  {
-   "name": "Pivo Démon Pekelná nadílka Lobkowicz",
-   "volume": "3x 0.5 l",
-   "volume_l": 1.5,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 69.9,
-   "price_per_l": 46.6,
-   "valid_from": null,
-   "valid_to": "2026-12-02",
-   "validity_text": "zítra končí",
-   "note": "balení obsahuje: 2 x 11°, 1 x 13°",
-   "brand": "Lobkowicz"
-  },
-  {
-   "name": "Primátor Tchyně – Pivo IPA",
-   "volume": "6x0,5 l vratná láhev",
-   "volume_l": 3.0,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
-   "price": 139.9,
-   "price_per_l": 46.64,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": null,
-   "brand": "Primátor"
   },
   {
    "name": "Desperados Original",
@@ -2908,20 +2235,6 @@
    "brand": null
   },
   {
-   "name": "Heineken světlý ležák, 6× 0,33 l, sklo, + záloha 18,-",
-   "volume": "6× 0,33 l",
-   "volume_l": 1.98,
-   "shop": "Globus",
-   "chain": "Globus",
-   "price": 99.9,
-   "price_per_l": 50.45,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-31",
-   "validity_text": "25. 11. – 31. 12.",
-   "note": null,
-   "brand": "Heineken"
-  },
-  {
    "name": "Budvar 33 světlý ležák, 6× 0,33 l, sklo, + záloha 18,-",
    "volume": "6× 0,33 l",
    "volume_l": 1.98,
@@ -2936,6 +2249,20 @@
    "brand": "Budvar"
   },
   {
+   "name": "Heineken světlý ležák, 6× 0,33 l, sklo, + záloha 18,-",
+   "volume": "6× 0,33 l",
+   "volume_l": 1.98,
+   "shop": "Globus",
+   "chain": "Globus",
+   "price": 99.9,
+   "price_per_l": 50.45,
+   "valid_from": "2026-11-25",
+   "valid_to": "2026-12-31",
+   "validity_text": "25. 11. – 31. 12.",
+   "note": null,
+   "brand": "Heineken"
+  },
+  {
    "name": "Pilsner Urquell – Pivo světlý ležák",
    "volume": "15x0,5 l vratná láhev",
    "volume_l": 7.5,
@@ -2947,34 +2274,6 @@
    "valid_to": "2026-12-08",
    "validity_text": "2. 12. – 8. 12.",
    "note": null,
-   "brand": "Pilsner Urquell"
-  },
-  {
-   "name": "Proud – Pivo různé druhy",
-   "volume": "0,5 l plech",
-   "volume_l": 0.5,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
-   "price": 25.9,
-   "price_per_l": 51.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": null,
-   "brand": null
-  },
-  {
-   "name": "Pilsner Urquell Pivo ležák světlý 500ml",
-   "volume": "0,5 l",
-   "volume_l": "0.5",
-   "shop": "Billa",
-   "chain": "Billa",
-   "price": 25.9,
-   "price_per_l": 51.8,
-   "valid_from": null,
-   "valid_to": null,
-   "validity_text": null,
-   "note": "původně 31,90 Kč",
    "brand": "Pilsner Urquell"
   },
   {
@@ -2999,9 +2298,9 @@
    "chain": "Albert",
    "price": 259.0,
    "price_per_l": 51.8,
-   "valid_from": "2026-11-18",
-   "valid_to": "2026-12-01",
-   "validity_text": "18. 11. – 1. 12.",
+   "valid_from": "2026-11-11",
+   "valid_to": "2027-01-03",
+   "validity_text": "11. 11. – 3. 1.",
    "note": null,
    "brand": "Pilsner Urquell"
   },
@@ -3034,60 +2333,32 @@
    "brand": "Radegast"
   },
   {
-   "name": "Proud světlý ležák",
-   "volume": "0,33 l",
-   "volume_l": 0.33,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 18.9,
-   "price_per_l": 57.3,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 23,90 Kč",
-   "brand": null
+   "name": "Pilsner Urquell Pivo ležák světlý 6 x 0,5l (3l)",
+   "volume": "3 l",
+   "volume_l": "3",
+   "shop": "Billa",
+   "chain": "Billa",
+   "price": 173.0,
+   "price_per_l": 57.67,
+   "valid_from": null,
+   "valid_to": null,
+   "validity_text": null,
+   "note": "původně 219,00 Kč",
+   "brand": "Pilsner Urquell"
   },
   {
-   "name": "Frisco",
-   "volume": "330 ml",
-   "volume_l": null,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 18.9,
-   "price_per_l": 57.3,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 25,90 Kč",
-   "brand": null
-  },
-  {
-   "name": "Frisco Cocktails Mimosa",
-   "volume": "330 ml",
-   "volume_l": null,
-   "shop": "Albert",
-   "chain": "Albert",
-   "price": 18.9,
-   "price_per_l": 57.3,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 27,90 Kč; jen supermarkety",
-   "brand": null
-  },
-  {
-   "name": "Radegast Drsná 15° – Pivo Výrazně hořký speciál",
-   "volume": "0,5 l plech",
-   "volume_l": 0.5,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
+   "name": "Pilsner Urquell Pivo ležák světlý 500ml",
+   "volume": "0,5 l",
+   "volume_l": "0.5",
+   "shop": "Billa",
+   "chain": "Billa",
    "price": 28.9,
    "price_per_l": 57.8,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": null,
-   "brand": "Radegast"
+   "valid_from": null,
+   "valid_to": null,
+   "validity_text": null,
+   "note": "původně 37,90 Kč",
+   "brand": "Pilsner Urquell"
   },
   {
    "name": "Radegast Drsná 15",
@@ -3146,6 +2417,20 @@
    "brand": "Krušovice"
   },
   {
+   "name": "Pivo světlý ležák Original Budweiser Budvar - soudek",
+   "volume": "5 l",
+   "volume_l": 5.0,
+   "shop": "COOP",
+   "chain": "COOP",
+   "price": 319.0,
+   "price_per_l": 63.8,
+   "valid_from": null,
+   "valid_to": "2026-12-15",
+   "validity_text": "do úterý 15. 12.",
+   "note": "do vyprodání zásob",
+   "brand": "Budvar"
+  },
+  {
    "name": "Pilsner Urquell 8pack + krýgl",
    "volume": "8× 0,5 l",
    "volume_l": 4.0,
@@ -3172,6 +2457,20 @@
    "validity_text": "25. 11. – 26. 12.",
    "note": null,
    "brand": "Bernard"
+  },
+  {
+   "name": "Pilsner Urquell Pivo ležák světlý 8 x 0,5l (4l) + krýgl 0,5 l",
+   "volume": "4 l",
+   "volume_l": "4",
+   "shop": "Billa",
+   "chain": "Billa",
+   "price": 289.0,
+   "price_per_l": 72.25,
+   "valid_from": null,
+   "valid_to": null,
+   "validity_text": null,
+   "note": "původně 339,00 Kč",
+   "brand": "Pilsner Urquell"
   },
   {
    "name": "Pilsner Urquell 6pack",
@@ -3244,20 +2543,6 @@
    "brand": "Pilsner Urquell"
   },
   {
-   "name": "Pilsner Urquell Pivo ležák světlý 8 x 0,5l (4l) + krýgl 0,5 l",
-   "volume": "4 l",
-   "volume_l": "4",
-   "shop": "Billa",
-   "chain": "Billa",
-   "price": 299.0,
-   "price_per_l": 74.75,
-   "valid_from": null,
-   "valid_to": null,
-   "validity_text": null,
-   "note": "původně 339,00 Kč",
-   "brand": "Pilsner Urquell"
-  },
-  {
    "name": "Pivo Pilsner Urquell - dárkové balení",
    "volume": "8x 0.5 l",
    "volume_l": 4.0,
@@ -3279,9 +2564,9 @@
    "chain": "Globus",
    "price": 299.9,
    "price_per_l": 74.97,
-   "valid_from": "2026-11-11",
-   "valid_to": "2026-12-31",
-   "validity_text": "11. 11. – 31. 12.",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "validity_text": "2. 12. – 8. 12.",
    "note": "původně 389,90 Kč",
    "brand": "Pilsner Urquell"
   },
@@ -3326,20 +2611,6 @@
    "validity_text": "11. 11. – 3. 1.",
    "note": "jen hypermarkety",
    "brand": "Bernard"
-  },
-  {
-   "name": "Pivo Pilsner Urquell - dárkové balení",
-   "volume": "7x 0.5 l",
-   "volume_l": 3.5,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 279.9,
-   "price_per_l": 79.97,
-   "valid_from": null,
-   "valid_to": "2026-12-02",
-   "validity_text": "zítra končí",
-   "note": "+ kulich, +21 Kč záloha na láhve",
-   "brand": "Pilsner Urquell"
   },
   {
    "name": "Bernard – Pivo světlý ležák",
@@ -3479,20 +2750,6 @@
    "valid_to": "2026-12-31",
    "validity_text": "11. 11. – 31. 12.",
    "note": "původně 479,90 Kč",
-   "brand": "Pilsner Urquell"
-  },
-  {
-   "name": "Pilsner Urquell – Vánoční 12° dárkové balení",
-   "volume": "7x0,5 l plech",
-   "volume_l": 3.5,
-   "shop": "Kaufland",
-   "chain": "Kaufland",
-   "price": 379.9,
-   "price_per_l": 108.55,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": null,
    "brand": "Pilsner Urquell"
   },
   {
@@ -3700,24 +2957,24 @@
    "price": 349.0,
    "price_per_l": 581.67,
    "valid_from": "2026-11-18",
-   "valid_to": "2026-12-01",
-   "validity_text": "18. 11. – 1. 12.",
-   "note": null,
+   "valid_to": "2026-12-24",
+   "validity_text": "18. 11. – 24. 12.",
+   "note": "jen supermarkety",
    "brand": null
   },
   {
-   "name": "Svijanský Máz světlý ležák",
+   "name": "Krušovice 10 výčepní pivo",
    "volume": null,
    "volume_l": null,
    "shop": "Globus",
    "chain": "Globus",
-   "price": 10.9,
+   "price": 9.9,
    "price_per_l": null,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "s kartou Globus Bonus; neplatí v: Praha-Štěrboholy",
-   "brand": "Svijany"
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "validity_text": "2. 12. – 8. 12.",
+   "note": "s kartou Globus Bonus",
+   "brand": "Krušovice"
   },
   {
    "name": "Velkopopovický Kozel světlé výčepní pivo",
@@ -3734,32 +2991,18 @@
    "brand": "Kozel"
   },
   {
-   "name": "Krušovice Bohém světlý ležák, sklo",
+   "name": "Zlatý Bažant prémiový ležák",
    "volume": null,
    "volume_l": null,
    "shop": "Globus",
    "chain": "Globus",
-   "price": 14.9,
+   "price": 12.9,
    "price_per_l": null,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "neplatí v: Praha-Štěrboholy",
-   "brand": "Krušovice"
-  },
-  {
-   "name": "Cool 0,0 % nealkoholické ochucené pivo, různé druhy, plech",
-   "volume": null,
-   "volume_l": null,
-   "shop": "Globus",
-   "chain": "Globus",
-   "price": 14.9,
-   "price_per_l": null,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 16,90 Kč; neplatí v: Praha-Štěrboholy",
-   "brand": null
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "validity_text": "2. 12. – 8. 12.",
+   "note": null,
+   "brand": "Zlatý Bažant"
   },
   {
    "name": "Rychtář Premium světlý ležák",
@@ -3776,20 +3019,6 @@
    "brand": "Rychtář"
   },
   {
-   "name": "Staropramen 12 světlý ležák, plech",
-   "volume": null,
-   "volume_l": null,
-   "shop": "Globus",
-   "chain": "Globus",
-   "price": 15.9,
-   "price_per_l": null,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "původně 17,90 Kč; neplatí v: Praha-Štěrboholy",
-   "brand": "Staropramen"
-  },
-  {
    "name": "Lobkowicz Premium světlý ležák",
    "volume": null,
    "volume_l": null,
@@ -3802,6 +3031,20 @@
    "validity_text": "25. 11. – 31. 12.",
    "note": null,
    "brand": "Lobkowicz"
+  },
+  {
+   "name": "Krušovice 12 světlý ležák, plech",
+   "volume": null,
+   "volume_l": null,
+   "shop": "Globus",
+   "chain": "Globus",
+   "price": 15.9,
+   "price_per_l": null,
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "validity_text": "2. 12. – 8. 12.",
+   "note": null,
+   "brand": "Krušovice"
   },
   {
    "name": "Heineken světlý ležák",
@@ -3832,18 +3075,102 @@
    "brand": "Birell"
   },
   {
-   "name": "Radegast Ryze hořká 12 světlý ležák, plech",
+   "name": "Radegast Rázná 10 světlé výčepní pivo, plech",
    "volume": null,
    "volume_l": null,
    "shop": "Globus",
    "chain": "Globus",
-   "price": 21.9,
+   "price": 17.9,
    "price_per_l": null,
-   "valid_from": "2026-11-25",
-   "valid_to": "2026-12-01",
-   "validity_text": "25. 11. – 1. 12.",
-   "note": "neplatí v: Praha-Štěrboholy",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "validity_text": "2. 12. – 8. 12.",
+   "note": null,
    "brand": "Radegast"
+  },
+  {
+   "name": "Birell míchaný nápoj z nealkoholického piva, ochucený, různé druhy, plech",
+   "volume": null,
+   "volume_l": null,
+   "shop": "Globus",
+   "chain": "Globus",
+   "price": 18.9,
+   "price_per_l": null,
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "validity_text": "2. 12. – 8. 12.",
+   "note": null,
+   "brand": "Birell"
+  },
+  {
+   "name": "Gambrinus Patron 12 světlý ležák, plech",
+   "volume": null,
+   "volume_l": null,
+   "shop": "Globus",
+   "chain": "Globus",
+   "price": 18.9,
+   "price_per_l": null,
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "validity_text": "2. 12. – 8. 12.",
+   "note": null,
+   "brand": "Gambrinus"
+  },
+  {
+   "name": "Bernard Jedenáctka světlý ležák",
+   "volume": null,
+   "volume_l": null,
+   "shop": "Globus",
+   "chain": "Globus",
+   "price": 18.9,
+   "price_per_l": null,
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "validity_text": "2. 12. – 8. 12.",
+   "note": null,
+   "brand": "Bernard"
+  },
+  {
+   "name": "Frisco",
+   "volume": "330 ml",
+   "volume_l": null,
+   "shop": "Albert",
+   "chain": "Albert",
+   "price": 18.9,
+   "price_per_l": null,
+   "valid_from": "2026-11-11",
+   "valid_to": "2027-01-03",
+   "validity_text": "11. 11. – 3. 1.",
+   "note": "původně 25,90 Kč; jen supermarkety",
+   "brand": null
+  },
+  {
+   "name": "Radegast Ryze hořká 12 světlý ležák, sklo",
+   "volume": null,
+   "volume_l": null,
+   "shop": "Globus",
+   "chain": "Globus",
+   "price": 19.9,
+   "price_per_l": null,
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "validity_text": "2. 12. – 8. 12.",
+   "note": null,
+   "brand": "Radegast"
+  },
+  {
+   "name": "Pilsner Urquell světlý ležák, plech",
+   "volume": null,
+   "volume_l": null,
+   "shop": "Globus",
+   "chain": "Globus",
+   "price": 28.9,
+   "price_per_l": null,
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "validity_text": "2. 12. – 8. 12.",
+   "note": null,
+   "brand": "Pilsner Urquell"
   },
   {
    "name": "Corona Extra",
@@ -3909,9 +3236,9 @@
    "chain": "Globus",
    "price": 599.9,
    "price_per_l": null,
-   "valid_from": "2026-11-11",
-   "valid_to": "2026-12-31",
-   "validity_text": "11. 11. – 31. 12.",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "validity_text": "2. 12. – 8. 12.",
    "note": "původně 699,90 Kč",
    "brand": "Bernard"
   },
