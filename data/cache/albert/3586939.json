@@ -1,0 +1,72 @@
+[
+ {
+  "name": "Corona Extra",
+  "price": 29.9,
+  "old_price": 42.9,
+  "volume": "0,33 l",
+  "price_per_l": 90.7,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Frisco",
+  "price": 18.9,
+  "old_price": 25.9,
+  "volume": "0,33 l",
+  "price_per_l": 57.3,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Proud ležák",
+  "price": 18.9,
+  "old_price": 23.9,
+  "volume": "0,33 l",
+  "price_per_l": 57.3,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Stella Artois",
+  "price": 18.9,
+  "old_price": 22.9,
+  "volume": "0,33 l",
+  "price_per_l": 57.3,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Heineken",
+  "price": 99.9,
+  "old_price": null,
+  "volume": "6× 0,33 l",
+  "price_per_l": 50.5,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Pilsner Urquell",
+  "price": 145.0,
+  "old_price": null,
+  "volume": "6× 0,33 l",
+  "price_per_l": 73.3,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Krušovice Bohém",
+  "price": 13.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 27.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ }
+]

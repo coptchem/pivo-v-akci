@@ -1,0 +1,32 @@
+[
+ {
+  "name": "VELKOPOPOVICKÝ KOZEL 11",
+  "price": 89.9,
+  "old_price": null,
+  "volume": "6 x 0,5 l",
+  "price_per_l": 29.97,
+  "note": null,
+  "valid_from": "2026-12-10",
+  "valid_to": "2026-12-13"
+ },
+ {
+  "name": "Zlatý Ležák Prémiový světlý ležák",
+  "price": 134.9,
+  "old_price": null,
+  "volume": "8× 0,5 l",
+  "price_per_l": 33.73,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Braník 11 Světlý ležák",
+  "price": 44.9,
+  "old_price": null,
+  "volume": "2 l",
+  "price_per_l": 22.45,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ }
+]

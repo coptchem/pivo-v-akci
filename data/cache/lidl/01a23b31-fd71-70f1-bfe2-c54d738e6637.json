@@ -1,0 +1,102 @@
+[
+ {
+  "name": "GAMBRINUS 10 Originál",
+  "price": 12.9,
+  "old_price": 16.9,
+  "volume": "0,5 l",
+  "price_per_l": 25.8,
+  "note": "s Lidl Plus",
+  "valid_from": "2026-12-07",
+  "valid_to": "2026-12-09"
+ },
+ {
+  "name": "PILSNER URQUELL Metr piv, dárkové balení, světlý ležák",
+  "price": 229.9,
+  "old_price": null,
+  "volume": "6× 0,5 l",
+  "price_per_l": 76.63,
+  "note": null,
+  "valid_from": "2026-12-07",
+  "valid_to": "2026-12-09"
+ },
+ {
+  "name": "RADEGAST Rázná 10",
+  "price": 99.9,
+  "old_price": null,
+  "volume": "6 x 0,5 l",
+  "price_per_l": 33.3,
+  "note": null,
+  "valid_from": "2026-12-07",
+  "valid_to": "2026-12-09"
+ },
+ {
+  "name": "ARGUS Nealko",
+  "price": 8.9,
+  "old_price": 11.9,
+  "volume": "0,5 l",
+  "price_per_l": 17.8,
+  "note": "s Lidl Plus",
+  "valid_from": "2026-12-07",
+  "valid_to": "2026-12-09"
+ },
+ {
+  "name": "ARGUS 11 Premium",
+  "price": 8.9,
+  "old_price": 12.9,
+  "volume": "0,5 l",
+  "price_per_l": 17.8,
+  "note": "s Lidl Plus",
+  "valid_from": "2026-12-07",
+  "valid_to": "2026-12-09"
+ },
+ {
+  "name": "SVIJANY Svijanská Desítka",
+  "price": 9.9,
+  "old_price": null,
+  "volume": "0,5 l",
+  "price_per_l": 19.8,
+  "note": null,
+  "valid_from": "2026-12-07",
+  "valid_to": "2026-12-09"
+ },
+ {
+  "name": "Multipack belgických piv",
+  "price": 199.9,
+  "old_price": null,
+  "volume": "6× 0,33 l",
+  "price_per_l": 100.96,
+  "note": null,
+  "valid_from": "2026-12-07",
+  "valid_to": "2026-12-09"
+ },
+ {
+  "name": "Výběr sládků",
+  "price": 119.9,
+  "old_price": null,
+  "volume": "7× 0,5 l",
+  "price_per_l": 34.26,
+  "note": null,
+  "valid_from": "2026-12-07",
+  "valid_to": "2026-12-09"
+ },
+ {
+  "name": "ARGUS 12 Maestic",
+  "price": 199.9,
+  "old_price": null,
+  "volume": "8× 0,5 l",
+  "price_per_l": 49.98,
+  "note": "s půllitrem",
+  "valid_from": "2026-12-07",
+  "valid_to": "2026-12-09"
+ },
+ {
+  "name": "PILSNER URQUELL Metr piv",
+  "price": 229.9,
+  "old_price": null,
+  "volume": "6× 0,5 l",
+  "price_per_l": 76.63,
+  "note": null,
+  "valid_from": "2026-12-07",
+  "valid_to": "2026-12-09"
+ }
+]
