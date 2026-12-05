@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04",
- "count": 248,
+ "updated": "2026-12-05",
+ "count": 254,
  "sources": {
   "Kaufland": {
    "source": "přímo",
@@ -12,7 +12,7 @@
   },
   "Billa": {
    "source": "přímo",
-   "count": 96
+   "count": 114
   },
   "Tesco": {
    "source": "přímo",
@@ -214,7 +214,7 @@
    "price_per_l": 19.95,
    "valid_from": null,
    "valid_to": "2026-12-06",
-   "validity_text": "do neděle 6. 12.",
+   "validity_text": "zítra končí",
    "note": "pet láhev",
    "brand": "Braník"
   },
@@ -807,6 +807,76 @@
    "brand": "Svijany"
   },
   {
+   "name": "Platan světlý ležák 0,5 l",
+   "volume": "0,5 l",
+   "volume_l": "0.5",
+   "shop": "Billa",
+   "chain": "Billa",
+   "price": 13.9,
+   "price_per_l": 27.8,
+   "valid_from": null,
+   "valid_to": null,
+   "validity_text": null,
+   "note": "původně 17,90 Kč",
+   "brand": "Platan"
+  },
+  {
+   "name": "Ježek 11 světlý ležák la.20/0,5 l",
+   "volume": "0,5 l",
+   "volume_l": "0.5",
+   "shop": "Billa",
+   "chain": "Billa",
+   "price": 13.9,
+   "price_per_l": 27.8,
+   "valid_from": null,
+   "valid_to": null,
+   "validity_text": null,
+   "note": "původně 17,90 Kč",
+   "brand": null
+  },
+  {
+   "name": "Uherský Brod Patriot 11",
+   "volume": "0,5 l",
+   "volume_l": "0.5",
+   "shop": "Billa",
+   "chain": "Billa",
+   "price": 13.9,
+   "price_per_l": 27.8,
+   "valid_from": null,
+   "valid_to": null,
+   "validity_text": null,
+   "note": "původně 17,90 Kč",
+   "brand": null
+  },
+  {
+   "name": "Lobkowicz Vévoda",
+   "volume": "0,5 l",
+   "volume_l": "0.5",
+   "shop": "Billa",
+   "chain": "Billa",
+   "price": 13.9,
+   "price_per_l": 27.8,
+   "valid_from": null,
+   "valid_to": null,
+   "validity_text": null,
+   "note": "původně 17,90 Kč",
+   "brand": "Lobkowicz"
+  },
+  {
+   "name": "Černá Hora Páter 11",
+   "volume": "0,5 l",
+   "volume_l": "0.5",
+   "shop": "Billa",
+   "chain": "Billa",
+   "price": 13.9,
+   "price_per_l": 27.8,
+   "valid_from": null,
+   "valid_to": null,
+   "validity_text": null,
+   "note": "původně 17,90 Kč",
+   "brand": "Černá Hora"
+  },
+  {
    "name": "Staropramen 11 pivo ležák světlý 0,5l",
    "volume": "0,5 l",
    "volume_l": "0.5",
@@ -819,6 +889,20 @@
    "validity_text": null,
    "note": "původně 19,90 Kč",
    "brand": "Staropramen"
+  },
+  {
+   "name": "Lobkowicz Premium Nealkoholický",
+   "volume": "0,5 l",
+   "volume_l": "0.5",
+   "shop": "Billa",
+   "chain": "Billa",
+   "price": 13.9,
+   "price_per_l": 27.8,
+   "valid_from": null,
+   "valid_to": null,
+   "validity_text": null,
+   "note": "původně 18,90 Kč",
+   "brand": "Lobkowicz"
   },
   {
    "name": "Radegast Rázná 10",
