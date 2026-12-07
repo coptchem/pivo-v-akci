@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-07",
+ "rows": [
+  {
+   "chain": "Albert",
+   "model": "claude-haiku-5-5",
+   "calls": 112,
+   "pages": 112,
+   "input_tokens": 366016,
+   "output_tokens": 10189
+  }
+ ]
+}

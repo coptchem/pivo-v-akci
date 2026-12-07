@@ -1,0 +1,172 @@
+[
+ {
+  "name": "Zlatý Bažant světlý ležák",
+  "price": 10.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 21.8,
+  "note": null,
+  "valid_from": "2026-12-09",
+  "valid_to": "2026-12-15"
+ },
+ {
+  "name": "Zlatý Bažant světlý ležák",
+  "price": 10.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 21.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Radegast Ryze hořká 12",
+  "price": 19.9,
+  "old_price": 25.9,
+  "volume": "0,5 l",
+  "price_per_l": 39.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Pilsner Urquell 6pack",
+  "price": 173.0,
+  "old_price": 219.0,
+  "volume": "6× 0,5 l",
+  "price_per_l": 57.67,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Cool 0.0 ochucené nealkoholické pivo",
+  "price": 13.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 27.8,
+  "note": "vybrané druhy",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Velkopopovický Kozel 10 6pack",
+  "price": 94.9,
+  "old_price": 147.0,
+  "volume": "6× 0,5 l",
+  "price_per_l": 31.64,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Krušovice Hořké nealko",
+  "price": 13.9,
+  "old_price": 22.9,
+  "volume": "0,5 l",
+  "price_per_l": 27.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Birell světlý nealkoholické pivo",
+  "price": 13.9,
+  "old_price": 20.9,
+  "volume": "0,5 l",
+  "price_per_l": 27.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Starobrno Medium světlý ležák",
+  "price": 11.9,
+  "old_price": 18.9,
+  "volume": "0,5 l",
+  "price_per_l": 23.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Staropramen 12 světlý ležák",
+  "price": 14.9,
+  "old_price": 25.9,
+  "volume": "0,5 l",
+  "price_per_l": 29.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Lobkowicz Premium světlý ležák",
+  "price": 11.9,
+  "old_price": 21.9,
+  "volume": "0,5 l",
+  "price_per_l": 23.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Staropramen 10 světlé výčepní pivo",
+  "price": 11.9,
+  "old_price": 16.9,
+  "volume": "0,5 l",
+  "price_per_l": 23.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Radegast Rázná 10 světlé výčepní pivo",
+  "price": 13.9,
+  "old_price": 18.9,
+  "volume": "0,5 l",
+  "price_per_l": 27.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Bernard Sváteční ležák",
+  "price": 18.9,
+  "old_price": 34.9,
+  "volume": "0,5 l",
+  "price_per_l": 37.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Braník světlé výčepní pivo",
+  "price": 39.9,
+  "old_price": 49.9,
+  "volume": "2 l",
+  "price_per_l": 19.95,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Březňák světlé výčepní pivo",
+  "price": 39.9,
+  "old_price": 57.9,
+  "volume": "2 l",
+  "price_per_l": 19.95,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Pilsner Urquell 7pack + gobletka světlý ležák",
+  "price": 259.0,
+  "old_price": null,
+  "volume": "7× 0,5 l",
+  "price_per_l": 74.0,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ }
+]
