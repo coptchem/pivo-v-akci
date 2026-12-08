@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Velkopopovický Kozel 10",
+  "price": 12.9,
+  "old_price": 17.9,
+  "volume": "0,5 l",
+  "price_per_l": 25.8,
+  "note": null,
+  "valid_from": "2026-12-09",
+  "valid_to": "2026-12-24"
+ },
+ {
+  "name": "Staropramen 12",
+  "price": 15.9,
+  "old_price": 26.9,
+  "volume": "0,5 l",
+  "price_per_l": 31.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Radegast Ryze hořká 12",
+  "price": 21.9,
+  "old_price": 29.9,
+  "volume": "0,5 l",
+  "price_per_l": 43.8,
+  "note": null,
+  "valid_from": "2026-12-02",
+  "valid_to": "2026-12-24"
+ },
+ {
+  "name": "Krušovice Original",
+  "price": 13.9,
+  "old_price": 22.9,
+  "volume": "0,5 l",
+  "price_per_l": 27.8,
+  "note": "s Clubcard",
+  "valid_from": null,
+  "valid_to": null
+ }
+]

@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-08",
+ "rows": [
+  {
+   "chain": "Tesco",
+   "model": "claude-haiku-5-5",
+   "calls": 61,
+   "pages": 60,
+   "input_tokens": 203426,
+   "output_tokens": 9703
+  }
+ ]
+}
