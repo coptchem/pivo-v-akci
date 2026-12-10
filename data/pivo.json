@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09",
- "count": 266,
+ "updated": "2026-12-10",
+ "count": 256,
  "sources": {
   "Kaufland": {
    "source": "přímo",
@@ -8,7 +8,7 @@
   },
   "Lidl": {
    "source": "přímo",
-   "count": 15
+   "count": 5
   },
   "Billa": {
    "source": "přímo",
@@ -36,34 +36,6 @@
   }
  },
  "items": [
-  {
-   "name": "ARGUS Nealko",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 8.9,
-   "price_per_l": 17.8,
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-09",
-   "validity_text": "7. 12. – 9. 12.",
-   "note": "s Lidl Plus; původně 11,90 Kč",
-   "brand": "Argus"
-  },
-  {
-   "name": "ARGUS 11 Premium",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 8.9,
-   "price_per_l": 17.8,
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-09",
-   "validity_text": "7. 12. – 9. 12.",
-   "note": "s Lidl Plus; původně 12,90 Kč",
-   "brand": "Argus"
-  },
   {
    "name": "Pivo světlý ležák 11° Excelent",
    "volume": "0.5 l",
@@ -105,20 +77,6 @@
    "validity_text": "9. 12. – 15. 12.",
    "note": null,
    "brand": null
-  },
-  {
-   "name": "SVIJANY Svijanská Desítka",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 9.9,
-   "price_per_l": 19.8,
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-09",
-   "validity_text": "7. 12. – 9. 12.",
-   "note": null,
-   "brand": "Svijany"
   },
   {
    "name": "Pivo světlý ležák 11° Staropramen",
@@ -581,20 +539,6 @@
    "validity_text": "9. 12. – 15. 12.",
    "note": "původně 20,90",
    "brand": "Primátor"
-  },
-  {
-   "name": "GAMBRINUS 10 Originál",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 12.9,
-   "price_per_l": 25.8,
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-09",
-   "validity_text": "7. 12. – 9. 12.",
-   "note": "s Lidl Plus; původně 16,90 Kč",
-   "brand": "Gambrinus"
   },
   {
    "name": "Svijanský Máz 11 % 0,5l",
@@ -1493,20 +1437,6 @@
    "brand": "Radegast"
   },
   {
-   "name": "RADEGAST Rázná 10",
-   "volume": "6 x 0,5 l",
-   "volume_l": 3.0,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 99.9,
-   "price_per_l": 33.3,
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-09",
-   "validity_text": "7. 12. – 9. 12.",
-   "note": null,
-   "brand": "Radegast"
-  },
-  {
    "name": "Zlatý Bažant – Pivo světlý ležák",
    "volume": "8x0,5 l plech",
    "volume_l": 4.0,
@@ -1771,20 +1701,6 @@
    "validity_text": "do úterý 15. 12.",
    "note": "+3 Kč záloha na láhev",
    "brand": "Kozel"
-  },
-  {
-   "name": "Výběr sládků",
-   "volume": "7× 0,5 l",
-   "volume_l": 3.5,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 119.9,
-   "price_per_l": 34.26,
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-09",
-   "validity_text": "7. 12. – 9. 12.",
-   "note": null,
-   "brand": null
   },
   {
    "name": "Velkopopovický Kozel 10 pivo výčepní světlé 6 x 0,5l (3l)",
@@ -2599,20 +2515,6 @@
    "brand": null
   },
   {
-   "name": "ARGUS 12 Maestic",
-   "volume": "8× 0,5 l",
-   "volume_l": 4.0,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 199.9,
-   "price_per_l": 49.98,
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-09",
-   "validity_text": "7. 12. – 9. 12.",
-   "note": null,
-   "brand": "Argus"
-  },
-  {
    "name": "Budvar 33 světlý ležák, 6× 0,33 l, sklo, + záloha 18,-",
    "volume": "6× 0,33 l",
    "volume_l": 1.98,
@@ -2907,7 +2809,7 @@
    "brand": "Pilsner Urquell"
   },
   {
-   "name": "Bernard – sváteční ležák 8x0,5 l vratná láhev",
+   "name": "Bernard – Pivo sváteční ležák",
    "volume": "8x0,5 l vratná láhev",
    "volume_l": 4.0,
    "shop": "Kaufland",
@@ -3089,34 +2991,6 @@
    "brand": "Pilsner Urquell"
   },
   {
-   "name": "PILSNER URQUELL Metr piv, dárkové balení, světlý ležák",
-   "volume": "6× 0,5 l",
-   "volume_l": 3.0,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 229.9,
-   "price_per_l": 76.63,
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-09",
-   "validity_text": "7. 12. – 9. 12.",
-   "note": null,
-   "brand": "Pilsner Urquell"
-  },
-  {
-   "name": "PILSNER URQUELL Metr piv",
-   "volume": "6× 0,5 l",
-   "volume_l": 3.0,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 229.9,
-   "price_per_l": 76.63,
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-09",
-   "validity_text": "7. 12. – 9. 12.",
-   "note": null,
-   "brand": "Pilsner Urquell"
-  },
-  {
    "name": "Pilsner Urquell světlý ležák, 6× 0,5 l plech",
    "volume": "6× 0,5 l",
    "volume_l": 3.0,
@@ -3255,20 +3129,6 @@
    "validity_text": "11. 11. – 31. 12.",
    "note": "původně 329,90 Kč",
    "brand": "Budvar"
-  },
-  {
-   "name": "Multipack belgických piv",
-   "volume": "6× 0,33 l",
-   "volume_l": 1.98,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 199.9,
-   "price_per_l": 100.96,
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-09",
-   "validity_text": "7. 12. – 9. 12.",
-   "note": null,
-   "brand": null
   },
   {
    "name": "Guinness Draught",
@@ -3509,6 +3369,20 @@
    "brand": null
   },
   {
+   "name": "Budvar světlé výčepní pivo",
+   "volume": null,
+   "volume_l": null,
+   "shop": "Globus",
+   "chain": "Globus",
+   "price": 11.9,
+   "price_per_l": null,
+   "valid_from": "2026-12-09",
+   "valid_to": "2026-12-15",
+   "validity_text": "9. 12. – 15. 12.",
+   "note": null,
+   "brand": "Budvar"
+  },
+  {
    "name": "Staropramen 10 světlé výčepní pivo, Nealko, Déčko",
    "volume": null,
    "volume_l": null,
@@ -3535,20 +3409,6 @@
    "validity_text": "9. 12. – 24. 12.",
    "note": null,
    "brand": "Krušovice"
-  },
-  {
-   "name": "Budvar světlé výčepní pivo",
-   "volume": null,
-   "volume_l": null,
-   "shop": "Globus",
-   "chain": "Globus",
-   "price": 11.9,
-   "price_per_l": null,
-   "valid_from": "2026-12-09",
-   "valid_to": "2026-12-15",
-   "validity_text": "9. 12. – 15. 12.",
-   "note": null,
-   "brand": "Budvar"
   },
   {
    "name": "Gambrinus Originál 10 světlé výčepní pivo",
