@@ -1,0 +1,32 @@
+[
+ {
+  "name": "PILSNER URQUELL Retro edice",
+  "price": 25.9,
+  "old_price": null,
+  "volume": "0,5 l",
+  "price_per_l": 51.8,
+  "note": null,
+  "valid_from": "2026-12-14",
+  "valid_to": "2026-12-16"
+ },
+ {
+  "name": "ARGUS 12 Maestic pivo",
+  "price": 199.9,
+  "old_price": null,
+  "volume": "8 x 0,5 l",
+  "price_per_l": 49.98,
+  "note": null,
+  "valid_from": "2026-12-14",
+  "valid_to": "2026-12-16"
+ },
+ {
+  "name": "SVIJANY Svijanský Máz",
+  "price": 10.9,
+  "old_price": 19.9,
+  "volume": "0,5 l",
+  "price_per_l": 21.8,
+  "note": null,
+  "valid_from": "2026-12-14",
+  "valid_to": "2026-12-16"
+ }
+]

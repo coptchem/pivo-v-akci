@@ -1,0 +1,19 @@
+[
+ {
+  "chain": "Lidl",
+  "offer": {
+   "name": "ARGUS 12 Maestic + půllitr",
+   "price": 199.9,
+   "old_price": null,
+   "volume": "8× 0,5 l",
+   "price_per_l": 49.98,
+   "note": null,
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-16"
+  },
+  "issues": [
+   "„ARGUS 12 Maestic + půllitr“: podle názvu to nevypadá na pivo (cider, sklenice, potravina…)"
+  ],
+  "action": "zahozeno"
+ }
+]

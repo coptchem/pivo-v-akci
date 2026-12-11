@@ -1,0 +1,92 @@
+[
+ {
+  "name": "RADEGAST Ryze hořká 12",
+  "price": 174.9,
+  "old_price": null,
+  "volume": "8× 0,5 l",
+  "price_per_l": 43.73,
+  "note": null,
+  "valid_from": "2026-12-17",
+  "valid_to": "2026-12-20"
+ },
+ {
+  "name": "BIRELL Višeň & Ostružina / BIRELL Sicilský citrón / BIRELL Pomelo & Grep",
+  "price": 18.9,
+  "old_price": null,
+  "volume": "0,5 l",
+  "price_per_l": 37.8,
+  "note": null,
+  "valid_from": "2026-12-17",
+  "valid_to": "2026-12-20"
+ },
+ {
+  "name": "BIRELL Světlý nealkoholické pivo",
+  "price": 17.9,
+  "old_price": 24.9,
+  "volume": "0,5 l",
+  "price_per_l": 35.8,
+  "note": null,
+  "valid_from": "2026-12-17",
+  "valid_to": "2026-12-20"
+ },
+ {
+  "name": "BIRELL nealkoholické pivo různé druhy",
+  "price": 18.9,
+  "old_price": null,
+  "volume": "0,5 l",
+  "price_per_l": 37.8,
+  "note": null,
+  "valid_from": "2026-12-17",
+  "valid_to": "2026-12-20"
+ },
+ {
+  "name": "Braník 2 l pivo světlé výčepní",
+  "price": 39.9,
+  "old_price": 49.9,
+  "volume": "2 l",
+  "price_per_l": 19.95,
+  "note": null,
+  "valid_from": "2026-12-17",
+  "valid_to": "2026-12-20"
+ },
+ {
+  "name": "Gambrinus 12 Patron",
+  "price": 14.9,
+  "old_price": null,
+  "volume": "0,5 l",
+  "price_per_l": 29.8,
+  "note": null,
+  "valid_from": "2026-12-17",
+  "valid_to": "2026-12-20"
+ },
+ {
+  "name": "Velkopopovický Kozel 12 světlý ležák",
+  "price": 18.9,
+  "old_price": null,
+  "volume": "0,5 l",
+  "price_per_l": 37.8,
+  "note": null,
+  "valid_from": "2026-12-17",
+  "valid_to": "2026-12-20"
+ },
+ {
+  "name": "ARGUS 10 Original",
+  "price": 11.9,
+  "old_price": 15.9,
+  "volume": "0,5 l",
+  "price_per_l": 23.8,
+  "note": null,
+  "valid_from": "2026-12-17",
+  "valid_to": "2026-12-20"
+ },
+ {
+  "name": "ARGUS 12 Maestic",
+  "price": 9.9,
+  "old_price": 14.9,
+  "volume": "0,5 l",
+  "price_per_l": 19.8,
+  "note": null,
+  "valid_from": "2026-12-18",
+  "valid_to": "2026-12-20"
+ }
+]

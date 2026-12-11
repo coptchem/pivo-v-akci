@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10",
- "count": 256,
+ "updated": "2026-12-11",
+ "count": 267,
  "sources": {
   "Kaufland": {
    "source": "přímo",
@@ -8,7 +8,7 @@
   },
   "Lidl": {
    "source": "přímo",
-   "count": 5
+   "count": 17
   },
   "Billa": {
    "source": "přímo",
@@ -79,6 +79,20 @@
    "brand": null
   },
   {
+   "name": "ARGUS 12 Maestic",
+   "volume": "0,5 l",
+   "volume_l": 0.5,
+   "shop": "Lidl",
+   "chain": "Lidl",
+   "price": 9.9,
+   "price_per_l": 19.8,
+   "valid_from": "2026-12-18",
+   "valid_to": "2026-12-20",
+   "validity_text": "18. 12. – 20. 12.",
+   "note": "původně 14,90 Kč",
+   "brand": "Argus"
+  },
+  {
    "name": "Pivo světlý ležák 11° Staropramen",
    "volume": "0.5 l",
    "volume_l": 0.5,
@@ -118,6 +132,20 @@
    "valid_to": "2026-12-13",
    "validity_text": "11. 12. – 13. 12.",
    "note": null,
+   "brand": "Braník"
+  },
+  {
+   "name": "Braník 2 l pivo světlé výčepní",
+   "volume": "2 l",
+   "volume_l": 2.0,
+   "shop": "Lidl",
+   "chain": "Lidl",
+   "price": 39.9,
+   "price_per_l": 19.95,
+   "valid_from": "2026-12-17",
+   "valid_to": "2026-12-20",
+   "validity_text": "17. 12. – 20. 12.",
+   "note": "původně 49,90 Kč",
    "brand": "Braník"
   },
   {
@@ -203,6 +231,20 @@
    "validity_text": "9. 12. – 15. 12.",
    "note": null,
    "brand": "Budvar"
+  },
+  {
+   "name": "SVIJANY Svijanský Máz",
+   "volume": "0,5 l",
+   "volume_l": 0.5,
+   "shop": "Lidl",
+   "chain": "Lidl",
+   "price": 10.9,
+   "price_per_l": 21.8,
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-16",
+   "validity_text": "14. 12. – 16. 12.",
+   "note": "původně 19,90 Kč",
+   "brand": "Svijany"
   },
   {
    "name": "Krušovice 10 sklo 0,5l",
@@ -343,6 +385,20 @@
    "validity_text": "9. 12. – 15. 12.",
    "note": null,
    "brand": "Holba"
+  },
+  {
+   "name": "ARGUS 10 Original",
+   "volume": "0,5 l",
+   "volume_l": 0.5,
+   "shop": "Lidl",
+   "chain": "Lidl",
+   "price": 11.9,
+   "price_per_l": 23.8,
+   "valid_from": "2026-12-17",
+   "valid_to": "2026-12-20",
+   "validity_text": "17. 12. – 20. 12.",
+   "note": "původně 15,90 Kč",
+   "brand": "Argus"
   },
   {
    "name": "Budvar Nealko pivo 0,5l",
@@ -1073,6 +1129,20 @@
    "brand": "Krušovice"
   },
   {
+   "name": "Gambrinus 12 Patron",
+   "volume": "0,5 l",
+   "volume_l": 0.5,
+   "shop": "Lidl",
+   "chain": "Lidl",
+   "price": 14.9,
+   "price_per_l": 29.8,
+   "valid_from": "2026-12-17",
+   "valid_to": "2026-12-20",
+   "validity_text": "17. 12. – 20. 12.",
+   "note": null,
+   "brand": "Gambrinus"
+  },
+  {
    "name": "Staropramen 12 pivo ležák světlý 0,5l",
    "volume": "0,5 l",
    "volume_l": "0.5",
@@ -1773,6 +1843,20 @@
    "brand": "Birell"
   },
   {
+   "name": "BIRELL Světlý nealkoholické pivo",
+   "volume": "0,5 l",
+   "volume_l": 0.5,
+   "shop": "Lidl",
+   "chain": "Lidl",
+   "price": 17.9,
+   "price_per_l": 35.8,
+   "valid_from": "2026-12-17",
+   "valid_to": "2026-12-20",
+   "validity_text": "17. 12. – 20. 12.",
+   "note": "původně 24,90 Kč",
+   "brand": "Birell"
+  },
+  {
    "name": "Birell Světlý nealkoholické pivo 0,5l",
    "volume": "0,5 l",
    "volume_l": "0.5",
@@ -1925,6 +2009,48 @@
    "validity_text": "do úterý 15. 12.",
    "note": "+24 Kč záloha na láhve",
    "brand": "Budvar"
+  },
+  {
+   "name": "BIRELL Višeň & Ostružina / BIRELL Sicilský citrón / BIRELL Pomelo & Grep",
+   "volume": "0,5 l",
+   "volume_l": 0.5,
+   "shop": "Lidl",
+   "chain": "Lidl",
+   "price": 18.9,
+   "price_per_l": 37.8,
+   "valid_from": "2026-12-17",
+   "valid_to": "2026-12-20",
+   "validity_text": "17. 12. – 20. 12.",
+   "note": null,
+   "brand": "Birell"
+  },
+  {
+   "name": "BIRELL nealkoholické pivo různé druhy",
+   "volume": "0,5 l",
+   "volume_l": 0.5,
+   "shop": "Lidl",
+   "chain": "Lidl",
+   "price": 18.9,
+   "price_per_l": 37.8,
+   "valid_from": "2026-12-17",
+   "valid_to": "2026-12-20",
+   "validity_text": "17. 12. – 20. 12.",
+   "note": null,
+   "brand": "Birell"
+  },
+  {
+   "name": "Velkopopovický Kozel 12 světlý ležák",
+   "volume": "0,5 l",
+   "volume_l": 0.5,
+   "shop": "Lidl",
+   "chain": "Lidl",
+   "price": 18.9,
+   "price_per_l": 37.8,
+   "valid_from": "2026-12-17",
+   "valid_to": "2026-12-20",
+   "validity_text": "17. 12. – 20. 12.",
+   "note": null,
+   "brand": "Kozel"
   },
   {
    "name": "Budweiser Budvar Original pivo ležák světlé 0,5l",
@@ -2235,6 +2361,20 @@
    "brand": "Radegast"
   },
   {
+   "name": "RADEGAST Ryze hořká 12",
+   "volume": "8× 0,5 l",
+   "volume_l": 4.0,
+   "shop": "Lidl",
+   "chain": "Lidl",
+   "price": 174.9,
+   "price_per_l": 43.73,
+   "valid_from": "2026-12-17",
+   "valid_to": "2026-12-20",
+   "validity_text": "17. 12. – 20. 12.",
+   "note": null,
+   "brand": "Radegast"
+  },
+  {
    "name": "Bernard Sváteční ležák 12 světlý 0,5l",
    "volume": "0,5 l",
    "volume_l": "0.5",
@@ -2515,6 +2655,20 @@
    "brand": null
   },
   {
+   "name": "ARGUS 12 Maestic pivo",
+   "volume": "8 x 0,5 l",
+   "volume_l": 4.0,
+   "shop": "Lidl",
+   "chain": "Lidl",
+   "price": 199.9,
+   "price_per_l": 49.98,
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-16",
+   "validity_text": "14. 12. – 16. 12.",
+   "note": null,
+   "brand": "Argus"
+  },
+  {
    "name": "Budvar 33 světlý ležák, 6× 0,33 l, sklo, + záloha 18,-",
    "volume": "6× 0,33 l",
    "volume_l": 1.98,
@@ -2578,9 +2732,9 @@
    "chain": "Lidl",
    "price": 25.9,
    "price_per_l": 51.8,
-   "valid_from": "2026-12-13",
+   "valid_from": "2026-12-14",
    "valid_to": "2026-12-16",
-   "validity_text": "13. 12. – 16. 12.",
+   "validity_text": "14. 12. – 16. 12.",
    "note": null,
    "brand": "Pilsner Urquell"
   },
