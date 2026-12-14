@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-14",
+ "rows": [
+  {
+   "chain": "Albert",
+   "model": "claude-haiku-5-5",
+   "calls": 104,
+   "pages": 102,
+   "input_tokens": 342578,
+   "output_tokens": 12846
+  },
+  {
+   "chain": "Tesco",
+   "model": "claude-haiku-5-5",
+   "calls": 58,
+   "pages": 56,
+   "input_tokens": 194111,
+   "output_tokens": 16685
+  },
+  {
+   "chain": "Tesco",
+   "model": "claude-sonnet-5-5",
+   "calls": 2,
+   "pages": 0,
+   "input_tokens": 8915,
+   "output_tokens": 504
+  }
+ ]
+}

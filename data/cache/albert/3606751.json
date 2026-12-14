@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Zlatý Bažant světlý ležák",
+  "price": 10.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 21.8,
+  "note": null,
+  "valid_from": "2026-12-16",
+  "valid_to": "2026-12-20"
+ },
+ {
+  "name": "Zlatý Bažant",
+  "price": 10.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 21.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Velkopopovický Kozel 11",
+  "price": 15.9,
+  "old_price": 26.9,
+  "volume": "0,5 l",
+  "price_per_l": 31.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Gambrinus Original 10 6pack",
+  "price": 89.9,
+  "old_price": 134.9,
+  "volume": "6× 0,5 l",
+  "price_per_l": 29.97,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Pilsner Urquell světlý ležák",
+  "price": 25.9,
+  "old_price": 31.9,
+  "volume": "0,5 l",
+  "price_per_l": 51.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Radegast Ryze hořká 12",
+  "price": 21.9,
+  "old_price": 29.9,
+  "volume": "0,5 l",
+  "price_per_l": 43.8,
+  "note": null,
+  "valid_from": "2026-12-16",
+  "valid_to": "2027-01-03"
+ },
+ {
+  "name": "Cool 0,0 Grep",
+  "price": 14.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 29.8,
+  "note": null,
+  "valid_from": "2026-12-16",
+  "valid_to": "2027-01-03"
+ },
+ {
+  "name": "Velkopopovický Kozel Nealko",
+  "price": 17.9,
+  "old_price": 22.9,
+  "volume": "0,5 l",
+  "price_per_l": 35.8,
+  "note": null,
+  "valid_from": "2026-12-16",
+  "valid_to": "2027-01-03"
+ },
+ {
+  "name": "Staropramen 12",
+  "price": 14.9,
+  "old_price": 25.9,
+  "volume": "0,5 l",
+  "price_per_l": 29.8,
+  "note": null,
+  "valid_from": "2026-12-16",
+  "valid_to": "2027-01-03"
+ },
+ {
+  "name": "Starobrno BITR/Medium",
+  "price": 15.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 31.8,
+  "note": null,
+  "valid_from": "2026-12-16",
+  "valid_to": "2027-01-03"
+ },
+ {
+  "name": "Excelent 11",
+  "price": 18.9,
+  "old_price": 26.9,
+  "volume": "0,5 l",
+  "price_per_l": 37.8,
+  "note": null,
+  "valid_from": "2026-12-16",
+  "valid_to": "2027-01-03"
+ },
+ {
+  "name": "Svijanský Máz",
+  "price": 15.9,
+  "old_price": 22.9,
+  "volume": "0,5 l",
+  "price_per_l": 31.8,
+  "note": null,
+  "valid_from": "2026-12-16",
+  "valid_to": "2027-01-03"
+ },
+ {
+  "name": "Budvar Výčepní",
+  "price": 10.9,
+  "old_price": 17.9,
+  "volume": "0,5 l",
+  "price_per_l": 21.8,
+  "note": null,
+  "valid_from": "2026-12-16",
+  "valid_to": "2027-01-03"
+ },
+ {
+  "name": "Braník",
+  "price": 9.9,
+  "old_price": 14.9,
+  "volume": "0,5 l",
+  "price_per_l": 19.8,
+  "note": null,
+  "valid_from": "2026-12-16",
+  "valid_to": "2027-01-03"
+ },
+ {
+  "name": "Staropramen 12",
+  "price": 12.9,
+  "old_price": 20.9,
+  "volume": "0,5 l",
+  "price_per_l": 25.8,
+  "note": null,
+  "valid_from": "2026-12-16",
+  "valid_to": "2027-01-03"
+ },
+ {
+  "name": "Radegast Ratar",
+  "price": 17.9,
+  "old_price": 25.9,
+  "volume": "0,5 l",
+  "price_per_l": 35.8,
+  "note": null,
+  "valid_from": "2026-12-16",
+  "valid_to": "2027-01-03"
+ },
+ {
+  "name": "Zlatopramen 11",
+  "price": 34.9,
+  "old_price": 54.9,
+  "volume": "1,5 l",
+  "price_per_l": 23.27,
+  "note": null,
+  "valid_from": "2026-12-16",
+  "valid_to": "2027-01-03"
+ },
+ {
+  "name": "Pilsner Urquell",
+  "price": 25.9,
+  "old_price": 31.9,
+  "volume": "0,5 l",
+  "price_per_l": 51.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ }
+]
