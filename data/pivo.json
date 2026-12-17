@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16",
- "count": 258,
+ "updated": "2026-12-17",
+ "count": 256,
  "sources": {
   "Kaufland": {
    "source": "přímo",
@@ -8,7 +8,7 @@
   },
   "Lidl": {
    "source": "přímo",
-   "count": 13
+   "count": 10
   },
   "Billa": {
    "source": "přímo",
@@ -174,20 +174,6 @@
    "valid_to": "2026-12-20",
    "validity_text": "16. 12. – 20. 12.",
    "note": null,
-   "brand": "Svijany"
-  },
-  {
-   "name": "SVIJANY Svijanský Máz",
-   "volume": "0,5 l",
-   "volume_l": 0.5,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 10.9,
-   "price_per_l": 21.8,
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-16",
-   "validity_text": "14. 12. – 16. 12.",
-   "note": "původně 19,90 Kč",
    "brand": "Svijany"
   },
   {
@@ -2501,20 +2487,6 @@
    "brand": null
   },
   {
-   "name": "ARGUS 12 Maestic pivo",
-   "volume": "8 x 0,5 l",
-   "volume_l": 4.0,
-   "shop": "Lidl",
-   "chain": "Lidl",
-   "price": 199.9,
-   "price_per_l": 49.98,
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-16",
-   "validity_text": "14. 12. – 16. 12.",
-   "note": null,
-   "brand": "Argus"
-  },
-  {
    "name": "Budvar 33 světlý ležák, 6× 0,33 l, sklo, + záloha 18,-",
    "volume": "6× 0,33 l",
    "volume_l": 1.98,
@@ -2564,9 +2536,9 @@
    "chain": "Lidl",
    "price": 25.9,
    "price_per_l": 51.8,
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-16",
-   "validity_text": "14. 12. – 16. 12.",
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-24",
+   "validity_text": "20. 12. – 24. 12.",
    "note": null,
    "brand": "Pilsner Urquell"
   },
