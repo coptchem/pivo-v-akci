@@ -1,0 +1,112 @@
+[
+ {
+  "name": "PILSNER URQUELL Retro edice",
+  "price": 25.9,
+  "old_price": null,
+  "volume": "0,5 l",
+  "price_per_l": 51.8,
+  "note": null,
+  "valid_from": "2026-12-21",
+  "valid_to": "2026-12-24"
+ },
+ {
+  "name": "GAMBRINUS 10 Originál",
+  "price": 89.9,
+  "old_price": null,
+  "volume": "6× 0,5 l",
+  "price_per_l": 29.97,
+  "note": null,
+  "valid_from": "2026-12-21",
+  "valid_to": "2026-12-24"
+ },
+ {
+  "name": "BRANÍK pivo světlé výčepní",
+  "price": 9.9,
+  "old_price": null,
+  "volume": "0,5 l",
+  "price_per_l": 19.8,
+  "note": null,
+  "valid_from": "2026-12-21",
+  "valid_to": "2026-12-27"
+ },
+ {
+  "name": "ARGUS 10 Original pivo světlé výčepní",
+  "price": 7.9,
+  "old_price": 11.9,
+  "volume": "0,5 l",
+  "price_per_l": 15.8,
+  "note": null,
+  "valid_from": "2026-12-21",
+  "valid_to": "2026-12-27"
+ },
+ {
+  "name": "KRUŠOVICE 12 světlý ležák",
+  "price": 129.9,
+  "old_price": null,
+  "volume": "8× 0,5 l",
+  "price_per_l": 32.48,
+  "note": null,
+  "valid_from": "2026-12-21",
+  "valid_to": "2026-12-27"
+ },
+ {
+  "name": "ARGUS Nealko",
+  "price": 7.9,
+  "old_price": 9.9,
+  "volume": "0,5 l",
+  "price_per_l": 15.8,
+  "note": "s Lidl Plus",
+  "valid_from": "2026-12-21",
+  "valid_to": "2026-12-24"
+ },
+ {
+  "name": "ZLATÝ BAŽANT",
+  "price": 12.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 25.8,
+  "note": null,
+  "valid_from": "2026-12-21",
+  "valid_to": "2026-12-24"
+ },
+ {
+  "name": "ZLATOPRAMEN 11",
+  "price": 34.9,
+  "old_price": null,
+  "volume": "1,5 l",
+  "price_per_l": 23.27,
+  "note": null,
+  "valid_from": "2026-12-21",
+  "valid_to": "2026-12-24"
+ },
+ {
+  "name": "EXCELENT 11",
+  "price": 11.9,
+  "old_price": 20.9,
+  "volume": "0,5 l",
+  "price_per_l": 23.8,
+  "note": null,
+  "valid_from": "2026-12-21",
+  "valid_to": "2026-12-24"
+ },
+ {
+  "name": "GAMBRINUS 10 Originál",
+  "price": 89.9,
+  "old_price": null,
+  "volume": "6× 0,5 l",
+  "price_per_l": 29.97,
+  "note": null,
+  "valid_from": "2026-12-21",
+  "valid_to": "2026-12-24"
+ },
+ {
+  "name": "RADEGAST Ryze hořká 12",
+  "price": 19.9,
+  "old_price": 25.9,
+  "volume": "0,5 l",
+  "price_per_l": 39.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ }
+]
