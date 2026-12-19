@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "count": 321,
  "sources": {
   "Kaufland": {
@@ -256,7 +256,7 @@
    "price_per_l": 19.8,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "+3 Kč záloha na láhev, do vyprodání zásob",
    "brand": "Svijany"
   },
@@ -270,7 +270,7 @@
    "price_per_l": 19.8,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "+3 Kč záloha na láhev, do vyprodání zásob",
    "brand": null
   },
@@ -438,7 +438,7 @@
    "price_per_l": 21.8,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "+3 Kč záloha na láhev, do vyprodání zásob",
    "brand": "Excelent"
   },
@@ -466,7 +466,7 @@
    "price_per_l": 21.8,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "+3 Kč záloha na láhev",
    "brand": "Budvar"
   },
@@ -564,7 +564,7 @@
    "price_per_l": 23.27,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "pet láhev, do vyprodání zásob",
    "brand": "Zlatopramen"
   },
@@ -1292,7 +1292,7 @@
    "price_per_l": 27.8,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "+3 Kč záloha na láhev",
    "brand": "Krušovice"
   },
@@ -1558,7 +1558,7 @@
    "price_per_l": 29.8,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "plech",
    "brand": "Staropramen"
   },
@@ -1572,7 +1572,7 @@
    "price_per_l": 29.8,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "+3 Kč záloha na láhev, do vyprodání zásob",
    "brand": "Gambrinus"
   },
@@ -1586,7 +1586,7 @@
    "price_per_l": 29.8,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "plech",
    "brand": "Krušovice"
   },
@@ -2244,7 +2244,7 @@
    "price_per_l": 33.8,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "plech",
    "brand": "Krušovice"
   },
@@ -2440,7 +2440,7 @@
    "price_per_l": 35.8,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "plech",
    "brand": "Radegast"
   },
@@ -2454,7 +2454,7 @@
    "price_per_l": 35.8,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "plech",
    "brand": "Kozel"
   },
@@ -2804,7 +2804,7 @@
    "price_per_l": 39.75,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "+3 Kč záloha na láhev, do vyprodání zásob",
    "brand": "Heineken"
   },
@@ -2930,7 +2930,7 @@
    "price_per_l": 39.8,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "+3 Kč záloha na láhev",
    "brand": "Radegast"
   },
@@ -2944,7 +2944,7 @@
    "price_per_l": 39.8,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "plech",
    "brand": "Budvar"
   },
@@ -4442,7 +4442,7 @@
    "price_per_l": null,
    "valid_from": null,
    "valid_to": "2026-12-20",
-   "validity_text": "do neděle 20. 12.",
+   "validity_text": "zítra končí",
    "note": "do vyprodání zásob",
    "brand": "Budvar"
   },
