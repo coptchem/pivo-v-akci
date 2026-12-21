@@ -1,0 +1,72 @@
+[
+ {
+  "name": "Pilsner Urquell",
+  "price": 25.9,
+  "old_price": null,
+  "volume": "0,5 l",
+  "price_per_l": 51.8,
+  "note": null,
+  "valid_from": "2026-12-27",
+  "valid_to": "2026-12-31"
+ },
+ {
+  "name": "Frisco",
+  "price": 18.9,
+  "old_price": 27.9,
+  "volume": "0,33 l",
+  "price_per_l": 57.27,
+  "note": "s Clubcard",
+  "valid_from": "2026-12-27",
+  "valid_to": "2026-12-31"
+ },
+ {
+  "name": "Gambrinus Originál 10",
+  "price": 12.9,
+  "old_price": 16.9,
+  "volume": "0,5 l",
+  "price_per_l": 25.8,
+  "note": "s Clubcard",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Krušovice Královský Ležák 12",
+  "price": 17.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 35.8,
+  "note": "s Clubcard",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Staropramen 12",
+  "price": 16.9,
+  "old_price": 26.9,
+  "volume": "0,5 l",
+  "price_per_l": 33.8,
+  "note": "s Clubcard",
+  "valid_from": "2026-12-27",
+  "valid_to": "2026-12-31"
+ },
+ {
+  "name": "Velkopopovický Kozel 12",
+  "price": 18.9,
+  "old_price": 29.9,
+  "volume": "0,5 l",
+  "price_per_l": 37.8,
+  "note": "s Clubcard",
+  "valid_from": "2026-12-27",
+  "valid_to": "2026-12-31"
+ },
+ {
+  "name": "Radegast Ryze Hořká 12",
+  "price": 19.9,
+  "old_price": 25.9,
+  "volume": "0,5 l",
+  "price_per_l": 39.8,
+  "note": "s Clubcard",
+  "valid_from": "2026-12-27",
+  "valid_to": "2026-12-31"
+ }
+]
