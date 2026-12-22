@@ -1,6 +1,6 @@
 [
  {
-  "name": "Svijanský Máz 11",
+  "name": "Svijanský Máz 11, světlý ležák",
   "price": 9.9,
   "old_price": 10.9,
   "volume": "0,5 l",
@@ -10,7 +10,7 @@
   "valid_to": "2026-12-24"
  },
  {
-  "name": "Birell Světlý nealkoholické pivo",
+  "name": "Birell Světlý",
   "price": 13.9,
   "old_price": 19.9,
   "volume": "0,5 l",
@@ -26,8 +26,8 @@
   "volume": "0,5 l",
   "price_per_l": 57.8,
   "note": "s Clubcard",
-  "valid_from": "2026-12-09",
-  "valid_to": "2027-01-02"
+  "valid_from": null,
+  "valid_to": null
  },
  {
   "name": "Radegast Rázná 10",
@@ -40,20 +40,20 @@
   "valid_to": "2026-12-24"
  },
  {
-  "name": "Braník světlé výčepní",
+  "name": "Braník",
   "price": 44.9,
   "old_price": 49.9,
   "volume": "2 l",
   "price_per_l": 22.45,
   "note": "s Clubcard",
-  "valid_from": "2026-12-09",
-  "valid_to": "2027-01-02"
+  "valid_from": null,
+  "valid_to": null
  },
  {
   "name": "Pilsner Urquell Metr",
   "price": 245.9,
   "old_price": 309.9,
-  "volume": "6× 0,5 l",
+  "volume": "6× 0,5 l, plech",
   "price_per_l": 81.97,
   "note": "s Clubcard",
   "valid_from": "2026-10-27",
@@ -63,8 +63,8 @@
   "name": "Krušovice Bohém Dárkové balení",
   "price": 249.9,
   "old_price": 289.9,
-  "volume": "8× 0,5 l + půllitr",
-  "price_per_l": null,
+  "volume": "8× 0,5 l, plech + půllitr",
+  "price_per_l": 62.48,
   "note": "s Clubcard",
   "valid_from": "2026-10-27",
   "valid_to": "2027-01-10"
@@ -80,7 +80,7 @@
   "valid_to": "2027-01-10"
  },
  {
-  "name": "Birell Active",
+  "name": "Birell Active nealkoholické pivo",
   "price": 18.9,
   "old_price": 24.9,
   "volume": "0,5 l",

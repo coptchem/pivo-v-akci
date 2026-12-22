@@ -1,0 +1,252 @@
+[
+ {
+  "name": "Radegast Ryze hořká 12",
+  "price": 21.9,
+  "old_price": 29.9,
+  "volume": "0,5 l",
+  "price_per_l": 43.8,
+  "note": null,
+  "valid_from": "2026-12-27",
+  "valid_to": "2027-01-03"
+ },
+ {
+  "name": "Radegast Ryze hořká 12",
+  "price": 21.9,
+  "old_price": 29.9,
+  "volume": "0,5 l",
+  "price_per_l": 43.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Zlatý Bažant světlý ležák",
+  "price": 10.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 21.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Velkopopovický Kozel 12",
+  "price": 17.9,
+  "old_price": 27.9,
+  "volume": "0,5 l",
+  "price_per_l": 35.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Krušovice Hořké nealko",
+  "price": 14.9,
+  "old_price": 22.9,
+  "volume": "0,5 l",
+  "price_per_l": 29.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Birell",
+  "price": 18.9,
+  "old_price": 24.9,
+  "volume": "0,5 l",
+  "price_per_l": 37.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Birell 4pack",
+  "price": 54.9,
+  "old_price": 69.9,
+  "volume": "4× 0,33 l",
+  "price_per_l": 41.6,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Pilsner Urquell",
+  "price": 28.9,
+  "old_price": 38.5,
+  "volume": "0,5 l",
+  "price_per_l": 57.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Staropramen 12",
+  "price": 14.9,
+  "old_price": 25.9,
+  "volume": "0,5 l",
+  "price_per_l": 29.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Desperados",
+  "price": 23.9,
+  "old_price": 34.9,
+  "volume": "0,5 l",
+  "price_per_l": 47.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Cool",
+  "price": 14.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 29.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Krušovice 11",
+  "price": 15.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 31.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Frisco",
+  "price": 16.9,
+  "old_price": 18.9,
+  "volume": "330 ml",
+  "price_per_l": 51.3,
+  "note": "vybrané druhy",
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Radegast Rázná 10 6pack",
+  "price": 98.9,
+  "old_price": 153,
+  "volume": "6× 0,5 l",
+  "price_per_l": 32.97,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Pilsner Urquell 6pack",
+  "price": 145,
+  "old_price": 169,
+  "volume": "6× 0,33 l",
+  "price_per_l": 73.3,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Velkopopovický Kozel 11",
+  "price": 15.9,
+  "old_price": 19.9,
+  "volume": "0,5 l",
+  "price_per_l": 31.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Corona Extra",
+  "price": 29.9,
+  "old_price": 42.9,
+  "volume": "330 ml",
+  "price_per_l": 90.7,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Gambrinus Original 10",
+  "price": 12.9,
+  "old_price": 16.9,
+  "volume": "0,5 l",
+  "price_per_l": 25.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Budvar Výčepní",
+  "price": 9.9,
+  "old_price": 17.9,
+  "volume": "0,5 l",
+  "price_per_l": 19.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Krušovice Ležák",
+  "price": 43.9,
+  "old_price": 58.9,
+  "volume": "1,5 l",
+  "price_per_l": 29.27,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Braník 11",
+  "price": 44.9,
+  "old_price": 69.9,
+  "volume": "2 l",
+  "price_per_l": 22.45,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Krušovice 10 světlé výčepní pivo",
+  "price": 13.9,
+  "old_price": 21.9,
+  "volume": "0,5 l",
+  "price_per_l": 27.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Svijanský Máz světlý ležák",
+  "price": 15.9,
+  "old_price": 22.9,
+  "volume": "0,5 l",
+  "price_per_l": 31.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Zubr Grand světlý ležák",
+  "price": 10.9,
+  "old_price": 17.9,
+  "volume": "0,5 l",
+  "price_per_l": 21.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ },
+ {
+  "name": "Zlatý Bažant světlý ležák",
+  "price": 10.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 21.8,
+  "note": null,
+  "valid_from": null,
+  "valid_to": null
+ }
+]

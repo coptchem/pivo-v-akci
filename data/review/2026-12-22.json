@@ -1,0 +1,19 @@
+[
+ {
+  "chain": "Tesco",
+  "offer": {
+   "name": "Krušovice Bohém Dárkové balení",
+   "price": 249.9,
+   "old_price": 289.9,
+   "volume": "8× 0,5 l, plech + půllitr",
+   "price_per_l": 249.9,
+   "note": "s Clubcard",
+   "valid_from": null,
+   "valid_to": "2027-01-10"
+  },
+  "issues": [
+   "„Krušovice Bohém Dárkové balení“: cena za litr 249.9 Kč neodpovídá ceně 249.9 Kč za 8× 0,5 l, plech + půllitr (vychází 62.48 Kč/l)"
+  ],
+  "action": "opraveno pravidly"
+ }
+]
