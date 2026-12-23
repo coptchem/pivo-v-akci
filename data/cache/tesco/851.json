@@ -23,21 +23,31 @@
   "name": "Pilsner Urquell Metr",
   "price": 245.9,
   "old_price": 309.9,
-  "volume": "6× 0,5 l, plech",
+  "volume": "6× 0,5 l",
   "price_per_l": 81.97,
   "note": "s Clubcard",
-  "valid_from": null,
+  "valid_from": "2026-10-27",
   "valid_to": "2027-01-10"
  },
  {
   "name": "Krušovice Bohém Dárkové balení",
   "price": 249.9,
   "old_price": 289.9,
-  "volume": "8× 0,5 l, plech + půllitr",
+  "volume": "8× 0,5 l",
   "price_per_l": null,
   "note": "s Clubcard",
-  "valid_from": null,
+  "valid_from": "2026-10-27",
   "valid_to": "2027-01-10"
+ },
+ {
+  "name": "Krušovice Královský Ležák 12",
+  "price": 17.9,
+  "old_price": 23.9,
+  "volume": "0,5 l",
+  "price_per_l": 35.8,
+  "note": "s Clubcard",
+  "valid_from": "2026-12-02",
+  "valid_to": "2026-12-24"
  },
  {
   "name": "Pilsner Urquell",
@@ -60,14 +70,14 @@
   "valid_to": "2026-12-24"
  },
  {
-  "name": "Krušovice Královský Ležák 12",
-  "price": 17.9,
-  "old_price": 23.9,
-  "volume": "0,5 l",
-  "price_per_l": 35.8,
+  "name": "Old Porter",
+  "price": 149.9,
+  "old_price": 219.9,
+  "volume": "0,75 l",
+  "price_per_l": 199.87,
   "note": "s Clubcard",
-  "valid_from": "2026-12-02",
-  "valid_to": "2026-12-24"
+  "valid_from": null,
+  "valid_to": null
  },
  {
   "name": "Staropramen 12",
@@ -90,7 +100,7 @@
   "valid_to": "2027-01-02"
  },
  {
-  "name": "Cool+ iso 0,0 %",
+  "name": "Cool+ iso 0,0 % Passion Fruit",
   "price": 18.9,
   "old_price": 23.9,
   "volume": "0,5 l",
@@ -100,7 +110,7 @@
   "valid_to": "2026-12-24"
  },
  {
-  "name": "Staropramen Cool",
+  "name": "Staropramen Cool 0,0 % (více druhů)",
   "price": 15.9,
   "old_price": 23.9,
   "volume": "0,5 l",
@@ -133,7 +143,7 @@
   "name": "Guinness Draught Stout Dárkové balení",
   "price": 229.9,
   "old_price": 299.9,
-  "volume": "3× 0,44 l",
+  "volume": "3× 440 ml",
   "price_per_l": null,
   "note": "s Clubcard",
   "valid_from": "2026-10-27",

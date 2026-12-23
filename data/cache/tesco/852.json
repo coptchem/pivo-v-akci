@@ -1,16 +1,16 @@
 [
  {
-  "name": "Svijanský Máz 11, světlý ležák",
+  "name": "Svijanský Máz 11 světlý ležák",
   "price": 9.9,
   "old_price": 10.9,
   "volume": "0,5 l",
   "price_per_l": 19.8,
   "note": null,
-  "valid_from": "2026-12-16",
-  "valid_to": "2026-12-24"
+  "valid_from": null,
+  "valid_to": null
  },
  {
-  "name": "Birell Světlý",
+  "name": "Birell Světlý nealkoholické pivo",
   "price": 13.9,
   "old_price": 19.9,
   "volume": "0,5 l",
@@ -53,7 +53,7 @@
   "name": "Pilsner Urquell Metr",
   "price": 245.9,
   "old_price": 309.9,
-  "volume": "6× 0,5 l, plech",
+  "volume": "6× 0,5 l",
   "price_per_l": 81.97,
   "note": "s Clubcard",
   "valid_from": "2026-10-27",
@@ -64,7 +64,7 @@
   "price": 249.9,
   "old_price": 289.9,
   "volume": "8× 0,5 l, plech + půllitr",
-  "price_per_l": 62.48,
+  "price_per_l": null,
   "note": "s Clubcard",
   "valid_from": "2026-10-27",
   "valid_to": "2027-01-10"
@@ -80,16 +80,6 @@
   "valid_to": "2027-01-10"
  },
  {
-  "name": "Birell Active nealkoholické pivo",
-  "price": 18.9,
-  "old_price": 24.9,
-  "volume": "0,5 l",
-  "price_per_l": 37.8,
-  "note": "s Clubcard",
-  "valid_from": "2026-12-16",
-  "valid_to": "2026-12-31"
- },
- {
   "name": "Velkopopovický Kozel 10",
   "price": 16.9,
   "old_price": 24.9,
@@ -98,6 +88,16 @@
   "note": "s Clubcard",
   "valid_from": null,
   "valid_to": null
+ },
+ {
+  "name": "Birell Active",
+  "price": 18.9,
+  "old_price": 24.9,
+  "volume": "0,5 l",
+  "price_per_l": 37.8,
+  "note": "s Clubcard",
+  "valid_from": "2026-12-16",
+  "valid_to": "2026-12-31"
  },
  {
   "name": "Staropramen 10",
