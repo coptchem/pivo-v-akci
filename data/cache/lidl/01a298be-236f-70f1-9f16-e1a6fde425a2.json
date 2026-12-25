@@ -1,0 +1,82 @@
+[
+ {
+  "name": "Velkopopovický Kozel 11 světlý ležák",
+  "price": 99.9,
+  "old_price": null,
+  "volume": "6× 0,5 l",
+  "price_per_l": 33.3,
+  "note": null,
+  "valid_from": "2026-12-28",
+  "valid_to": "2026-12-31"
+ },
+ {
+  "name": "Pilsner Urquell Retro edice",
+  "price": 25.9,
+  "old_price": null,
+  "volume": "0,5 l",
+  "price_per_l": 51.8,
+  "note": null,
+  "valid_from": "2026-12-28",
+  "valid_to": "2026-12-31"
+ },
+ {
+  "name": "ARGUS 11 Premium",
+  "price": 9.9,
+  "old_price": 12.9,
+  "volume": "0,5 l",
+  "price_per_l": 19.8,
+  "note": null,
+  "valid_from": "2026-12-28",
+  "valid_to": "2026-12-31"
+ },
+ {
+  "name": "ARGUS Radler Nealko",
+  "price": 11.9,
+  "old_price": 16.9,
+  "volume": "0,5 l",
+  "price_per_l": 23.8,
+  "note": null,
+  "valid_from": "2026-12-28",
+  "valid_to": "2026-12-31"
+ },
+ {
+  "name": "SVIJANSKÝ MÁZ",
+  "price": 15.9,
+  "old_price": null,
+  "volume": "0,5 l",
+  "price_per_l": 31.8,
+  "note": null,
+  "valid_from": "2026-12-28",
+  "valid_to": "2026-12-31"
+ },
+ {
+  "name": "VELKOPOPOVICKÝ KOZEL 10",
+  "price": 12.9,
+  "old_price": 17.9,
+  "volume": "0,5 l",
+  "price_per_l": 25.8,
+  "note": null,
+  "valid_from": "2026-12-28",
+  "valid_to": "2026-12-31"
+ },
+ {
+  "name": "FRISCO",
+  "price": 19.9,
+  "old_price": 25.9,
+  "volume": "0,33 l",
+  "price_per_l": 60.3,
+  "note": null,
+  "valid_from": "2026-12-28",
+  "valid_to": "2026-12-31"
+ },
+ {
+  "name": "BUDWEISER Budvar výčepní",
+  "price": 10.9,
+  "old_price": null,
+  "volume": "0,5 l",
+  "price_per_l": 21.8,
+  "note": null,
+  "valid_from": "2026-12-28",
+  "valid_to": "2026-12-31"
+ }
+]
